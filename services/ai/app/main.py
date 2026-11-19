@@ -12,8 +12,11 @@ app = FastAPI(title="LegalAid AI Service", version="0.1.0")
 
 @app.on_event("startup")
 def startup():
-    # Automatically create database tables if they do not exist
-    Base.metadata.create_all(bind=engine)
+    try:
+        # Automatically create database tables if they do not exist
+        Base.metadata.create_all(bind=engine)
+    except Exception as e:
+        print(f"Warning: Database connection deferred during startup ({e}). Continuing...")
 
 
 app.include_router(documents_router, prefix="/api")
