@@ -87,7 +87,7 @@ def test_provider_http_contract():
         if request.url.path=='/embed':return httpx.Response(200,json={'data':[{'values':[.2,.4]}],'usage':{'total_tokens':3}})
         if request.url.path=='/query':return httpx.Response(200,json={'matches':[{'id':'a','score':.9}],'usage':{'read_units':1}})
         if request.url.path=='/rerank':return httpx.Response(200,json={'data':[{'index':1,'score':.8}],'usage':{'rerank_units':1}})
-        return httpx.Response(429,json={'error':'private API response with key abc'})
+        return httpx.Response(401,json={'error':'private API response with key abc'})
     async def exercise():
         p=Providers(Settings('secret','https://index.pinecone.io','secret','m','e','r',{}))
         await p.client.aclose();p.client=httpx.AsyncClient(transport=httpx.MockTransport(handler))
@@ -95,7 +95,7 @@ def test_provider_http_contract():
         assert (await p.query('namespace','doc',[.2,.4],5))[0][0]['id']=='a'
         assert (await p.rerank('query',[{'id':'a','text':'a'},{'id':'b','text':'b'}],2))[0][0]['id']=='b'
         try:await p.generate('p','q','c')
-        except ProviderError as e:assert str(e)=='groq HTTP 429'
+        except ProviderError as e:assert str(e)=='groq HTTP 401'
         else:assert False,'Expected provider failure'
         await p.close()
     asyncio.run(exercise())

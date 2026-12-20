@@ -1,4 +1,5 @@
 import os
+import asyncio
 from dataclasses import dataclass
 from pathlib import Path
 from urllib.parse import urlparse
@@ -49,7 +50,15 @@ class Providers:
             base=s.host if provider=='index' else 'https://api.pinecone.io'
             headers={'Api-Key':s.pinecone_key, 'X-Pinecone-Api-Version':'2025-10'}
         try:
-            response=await self.client.post(base+path, headers=headers, json=payload)
+            for attempt in range(7):
+                response=await self.client.post(base+path, headers=headers, json=payload)
+                if response.status_code != 429 or attempt == 6:
+                    break
+                try:
+                    delay=float(response.headers.get('retry-after', 2 ** (attempt + 1)))
+                except ValueError:
+                    delay=2 ** (attempt + 1)
+                await asyncio.sleep(max(1, min(delay, 75)))
             response.raise_for_status()
             return response.json()
         except httpx.HTTPStatusError as e:
