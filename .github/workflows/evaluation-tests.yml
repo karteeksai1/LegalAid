@@ -1,0 +1,18 @@
+name: Evaluation lab checks
+on:
+  pull_request:
+    paths:
+      - 'services/eval_lab/**'
+      - 'evals/golden_v2/**'
+      - '.github/workflows/evaluation-tests.yml'
+jobs:
+  deterministic-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r services/eval_lab/requirements.txt
+      - run: python -m pytest services/eval_lab/tests -q
+      - run: python evals/golden_v2/score.py

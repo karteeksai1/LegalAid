@@ -300,3 +300,7 @@ The **Legal Synthesis Engine** reconciles conflicting perspectives across the ag
 - **Pre-Flight Contract Classifier**: Validates whether uploaded files are genuine contracts with binding obligations (versus non-legal documents like personal IDs or receipts) and seamlessly handles unfilled contract templates (e.g. standard NDAs with blank signature fields).
 - **Persistent Multi-Session Lifecycle**: Documents, analysis findings, and chat histories persist across user logout/login sessions in Neon PostgreSQL, with hard cascading database deletes when documents are removed.
 
+
+## RAG Quality Lab
+
+Run `pnpm dev:eval` to open the evaluation dashboard at http://127.0.0.1:8010. It compares Pinecone vector search, hybrid BM25 + vector search, and hybrid with reranking on the 50-case golden dataset. See [setup and evaluation documentation](services/eval_lab/README.md). Configure `.env.eval` from `.env.eval.example`, index the corpus, then start a comparison. Run `pnpm test:eval` for deterministic checks.

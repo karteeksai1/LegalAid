@@ -12,10 +12,11 @@
     "compare": "./services/ai/.venv/bin/python scripts/compare_findings.py",
     "build": "pnpm -r build",
     "test": "pnpm -r test",
-    "typecheck": "pnpm -r build"
+    "typecheck": "pnpm -r build",
+    "dev:eval": "./services/ai/.venv/bin/python -m uvicorn services.eval_lab.app:app --host 127.0.0.1 --port 8010",
+    "test:eval": "./services/ai/.venv/bin/python -m pytest services/eval_lab/tests -q"
   },
   "devDependencies": {
     "typescript": "^5.7.2"
   }
 }
-

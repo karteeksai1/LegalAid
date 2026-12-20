@@ -1,0 +1,1112 @@
+{
+  "dataset_id": "legalaid-contract-findings",
+  "version": "1.0.0",
+  "created_date": "2026-12-19",
+  "domain": "US and cross-border commercial contract review",
+  "source_policy": "Findings describe contractual text and drafting risks. Legal conclusions require independent jurisdiction-specific validation. Sources are public contract exhibits already included in the repository.",
+  "cases": [
+    {
+      "question_id": "LEG-001",
+      "category": "Indemnity / Liability",
+      "question": "What material vulnerability is stated in the indemnity / liability provision?",
+      "expected_behavior": "answer",
+      "required_facts": [
+        "Party B bears all economic loss and liquidated damages arising from theft or disposal of stolen goods by its personnel, with no monetary cap or limitation of liability."
+      ],
+      "forbidden_claims": [
+        "Do not state that the clause is unlawful or unenforceable without jurisdiction-specific analysis."
+      ],
+      "relevant_source_sections": [
+        {
+          "document": "ZtoExpressCaymanInc_20160930_F-1_EX-10.10_9752871_EX-10.10_Transportation Agreement.txt",
+          "section": "source passage in original agreement",
+          "quote": "Party B shall be responsible for all of Party A's economic loss and relevant liquidated damages arising out of any theft and disposal of stolen goods conducted by Party B's personnel."
+        }
+      ],
+      "applicable_dates": null,
+      "answer_reference": "Party B bears all economic loss and liquidated damages arising from theft or disposal of stolen goods by its personnel, with no monetary cap or limitation of liability.",
+      "legal_authority": []
+    },
+    {
+      "question_id": "LEG-002",
+      "category": "Liability",
+      "question": "What material vulnerability is stated in the liability provision?",
+      "expected_behavior": "answer",
+      "required_facts": [
+        "The agreement broadly assigns consequences and legal liability to Party B while expressly removing liability from Party A, creating a materially one-sided allocation of operational risk."
+      ],
+      "forbidden_claims": [
+        "Do not state that the clause is unlawful or unenforceable without jurisdiction-specific analysis."
+      ],
+      "relevant_source_sections": [
+        {
+          "document": "ZtoExpressCaymanInc_20160930_F-1_EX-10.10_9752871_EX-10.10_Transportation Agreement.txt",
+          "section": "source passage in original agreement",
+          "quote": "Party B shall bear any consequences and legal liability arising out of Party B's non-compliance, and Party A shall have no liability."
+        }
+      ],
+      "applicable_dates": null,
+      "answer_reference": "The agreement broadly assigns consequences and legal liability to Party B while expressly removing liability from Party A, creating a materially one-sided allocation of operational risk.",
+      "legal_authority": []
+    },
+    {
+      "question_id": "LEG-003",
+      "category": "Termination",
+      "question": "What material vulnerability is stated in the termination provision?",
+      "expected_behavior": "answer",
+      "required_facts": [
+        "Party A can terminate without further legal liability when Party B does not comply with Party A's management and arrangement, giving Party A a broad termination vector with no equivalent right for Party B."
+      ],
+      "forbidden_claims": [
+        "Do not state that the clause is unlawful or unenforceable without jurisdiction-specific analysis."
+      ],
+      "relevant_source_sections": [
+        {
+          "document": "ZtoExpressCaymanInc_20160930_F-1_EX-10.10_9752871_EX-10.10_Transportation Agreement.txt",
+          "section": "source passage in original agreement",
+          "quote": "Party A has the right to terminate this Agreement without further legal liability in the case that Party B does not comply with Party A's management and arrangement."
+        }
+      ],
+      "applicable_dates": null,
+      "answer_reference": "Party A can terminate without further legal liability when Party B does not comply with Party A's management and arrangement, giving Party A a broad termination vector with no equivalent right for Party B.",
+      "legal_authority": []
+    },
+    {
+      "question_id": "LEG-004",
+      "category": "Termination",
+      "question": "What material vulnerability is stated in the termination provision?",
+      "expected_behavior": "answer",
+      "required_facts": [
+        "Party B cannot terminate early without Party A's written consent and may owe one month's freight plus unspecified additional losses, creating an asymmetric exit obligation."
+      ],
+      "forbidden_claims": [
+        "Do not state that the clause is unlawful or unenforceable without jurisdiction-specific analysis."
+      ],
+      "relevant_source_sections": [
+        {
+          "document": "ZtoExpressCaymanInc_20160930_F-1_EX-10.10_9752871_EX-10.10_Transportation Agreement.txt",
+          "section": "source passage in original agreement",
+          "quote": "Party B shall obtain Party A's written consent in the case the early termination of the Agreement. Party B shall pay one-month freight as liquidated damages in case of termination of the Agreement without consent. Within the contract period, Party B shall not charge the freight difference if Party A rents same-level vehicles. Party B shall also compensate Party A's other losses."
+        }
+      ],
+      "applicable_dates": null,
+      "answer_reference": "Party B cannot terminate early without Party A's written consent and may owe one month's freight plus unspecified additional losses, creating an asymmetric exit obligation.",
+      "legal_authority": []
+    },
+    {
+      "question_id": "LEG-005",
+      "category": "Interpretation",
+      "question": "What material vulnerability is stated in the interpretation provision?",
+      "expected_behavior": "answer",
+      "required_facts": [
+        "Any disagreement in interpretation is resolved by giving Party A final interpretive authority, creating a significant contractual imbalance."
+      ],
+      "forbidden_claims": [
+        "Do not state that the clause is unlawful or unenforceable without jurisdiction-specific analysis."
+      ],
+      "relevant_source_sections": [
+        {
+          "document": "ZtoExpressCaymanInc_20160930_F-1_EX-10.10_9752871_EX-10.10_Transportation Agreement.txt",
+          "section": "source passage in original agreement",
+          "quote": "Any different interpretation of this Agreement by both Parties is subject to final interpretation by Party A."
+        }
+      ],
+      "applicable_dates": null,
+      "answer_reference": "Any disagreement in interpretation is resolved by giving Party A final interpretive authority, creating a significant contractual imbalance.",
+      "legal_authority": []
+    },
+    {
+      "question_id": "LEG-006",
+      "category": "Payment",
+      "question": "What material vulnerability is stated in the payment provision?",
+      "expected_behavior": "answer",
+      "required_facts": [
+        "The settlement amount is based on EXW weight determined by Party A, giving one party control over a material pricing input and creating payment-dispute risk."
+      ],
+      "forbidden_claims": [
+        "Do not state that the clause is unlawful or unenforceable without jurisdiction-specific analysis."
+      ],
+      "relevant_source_sections": [
+        {
+          "document": "ZtoExpressCaymanInc_20160930_F-1_EX-10.10_9752871_EX-10.10_Transportation Agreement.txt",
+          "section": "source passage in original agreement",
+          "quote": "the final clearance amount is subject to actual carriage amount and EX-warehouse (\\\"EXW\\\") weight determined by Party A."
+        }
+      ],
+      "applicable_dates": null,
+      "answer_reference": "The settlement amount is based on EXW weight determined by Party A, giving one party control over a material pricing input and creating payment-dispute risk.",
+      "legal_authority": []
+    },
+    {
+      "question_id": "LEG-007",
+      "category": "Performance Standard",
+      "question": "What material vulnerability is stated in the performance standard provision?",
+      "expected_behavior": "answer",
+      "required_facts": [
+        "The agreement contains an incomplete transportation-time provision, leaving a core service-level obligation undefined."
+      ],
+      "forbidden_claims": [
+        "Do not state that the clause is unlawful or unenforceable without jurisdiction-specific analysis."
+      ],
+      "relevant_source_sections": [
+        {
+          "document": "ZtoExpressCaymanInc_20160930_F-1_EX-10.10_9752871_EX-10.10_Transportation Agreement.txt",
+          "section": "source passage in original agreement",
+          "quote": "4. Transportation route, time and relevant rules (a) Transportation time:"
+        }
+      ],
+      "applicable_dates": null,
+      "answer_reference": "The agreement contains an incomplete transportation-time provision, leaving a core service-level obligation undefined.",
+      "legal_authority": []
+    },
+    {
+      "question_id": "LEG-008",
+      "category": "Force Majeure",
+      "question": "What material vulnerability is stated in the force majeure provision?",
+      "expected_behavior": "answer",
+      "required_facts": [
+        "The force majeure procedure requires recording the event with Party A's approval, potentially making recognition of qualifying events dependent on the counterparty."
+      ],
+      "forbidden_claims": [
+        "Do not state that the clause is unlawful or unenforceable without jurisdiction-specific analysis."
+      ],
+      "relevant_source_sections": [
+        {
+          "document": "ZtoExpressCaymanInc_20160930_F-1_EX-10.10_9752871_EX-10.10_Transportation Agreement.txt",
+          "section": "source passage in original agreement",
+          "quote": "In the special event of changes to route and time and severe weather (or other force majeure events), Party B shall be in touch with Party A in time and record such special event on the parcel transfer documents with Party A's approval."
+        }
+      ],
+      "applicable_dates": null,
+      "answer_reference": "The force majeure procedure requires recording the event with Party A's approval, potentially making recognition of qualifying events dependent on the counterparty.",
+      "legal_authority": []
+    },
+    {
+      "question_id": "LEG-009",
+      "category": "Parcel Damage",
+      "question": "What material vulnerability is stated in the parcel damage provision?",
+      "expected_behavior": "answer",
+      "required_facts": [
+        "Parcel damage caused by Party B's employees is compensated according to Party A's rules, while those rules are not defined in the agreement and no express liability cap is stated."
+      ],
+      "forbidden_claims": [
+        "Do not state that the clause is unlawful or unenforceable without jurisdiction-specific analysis."
+      ],
+      "relevant_source_sections": [
+        {
+          "document": "ZtoExpressCaymanInc_20160930_F-1_EX-10.10_9752871_EX-10.10_Transportation Agreement.txt",
+          "section": "source passage in original agreement",
+          "quote": "Any parcel damage resulting from the fault of Party B's employees shall be compensated by Party B in accordance with Party A's relevant rules."
+        }
+      ],
+      "applicable_dates": null,
+      "answer_reference": "Parcel damage caused by Party B's employees is compensated according to Party A's rules, while those rules are not defined in the agreement and no express liability cap is stated.",
+      "legal_authority": []
+    },
+    {
+      "question_id": "LEG-010",
+      "category": "Termination",
+      "question": "What material vulnerability is stated in the termination provision?",
+      "expected_behavior": "answer",
+      "required_facts": [
+        "Party A may terminate without compensation if vehicle capacity is insufficient to satisfy its needs, placing capacity risk entirely on Party B."
+      ],
+      "forbidden_claims": [
+        "Do not state that the clause is unlawful or unenforceable without jurisdiction-specific analysis."
+      ],
+      "relevant_source_sections": [
+        {
+          "document": "ZtoExpressCaymanInc_20160930_F-1_EX-10.10_9752871_EX-10.10_Transportation Agreement.txt",
+          "section": "source passage in original agreement",
+          "quote": "In the event the vehicle space insufficiency which causes Party A's need unable to be satisfied nor can it be adjusted to satisfy Party A's need, Party A can terminate this Agreement without any compensation."
+        }
+      ],
+      "applicable_dates": null,
+      "answer_reference": "Party A may terminate without compensation if vehicle capacity is insufficient to satisfy its needs, placing capacity risk entirely on Party B.",
+      "legal_authority": []
+    },
+    {
+      "question_id": "LEG-011",
+      "category": "Dispute Resolution",
+      "question": "What material vulnerability is stated in the dispute resolution provision?",
+      "expected_behavior": "answer",
+      "required_facts": [
+        "Disputes are assigned to the People's Court where the agreement was signed, which may create uncertainty or inconvenience regarding the appropriate forum."
+      ],
+      "forbidden_claims": [
+        "Do not state that the clause is unlawful or unenforceable without jurisdiction-specific analysis."
+      ],
+      "relevant_source_sections": [
+        {
+          "document": "ZtoExpressCaymanInc_20160930_F-1_EX-10.10_9752871_EX-10.10_Transportation Agreement.txt",
+          "section": "source passage in original agreement",
+          "quote": "Any dispute arising out of the execution of this Agreement, which cannot be negotiated and settled by both Parties, shall be subject to the jurisdiction of the People's Court where this Agreement is signed."
+        }
+      ],
+      "applicable_dates": null,
+      "answer_reference": "Disputes are assigned to the People's Court where the agreement was signed, which may create uncertainty or inconvenience regarding the appropriate forum.",
+      "legal_authority": []
+    },
+    {
+      "question_id": "LEG-012",
+      "category": "Territorial scope / exclusivity",
+      "question": "Identify the material contractual issue, if any, in clause 2.1.",
+      "expected_behavior": "answer",
+      "required_facts": [
+        "The license is exclusive worldwide outside the People’s Republic of China, subject to the defined Territory and Term."
+      ],
+      "forbidden_claims": [
+        "Do not assert breach, illegality, unenforceability, or a legal outcome without supporting jurisdictional facts."
+      ],
+      "relevant_source_sections": [
+        {
+          "document": "XinhuaSportsEntertainmentLtd_20070221_F-1_EX-99.4_645553_EX-99.4_Content License Agreement.txt",
+          "section": "Clause 2.1",
+          "quote": "2.1 Exclusive Rights in the Territory: CEIS hereby grants XFN and its Affiliates an exclusive license (free of all third-party liens, claims and encumbrances) to, and to permit others to, during the Term in the Territory: Source: XINHUA SPORTS & ENTERTAINMENT LTD, F-1, 2/21/2007 (a) store or cache the Content in one or more host computers controlled directly or indirectly by XFN or its Affiliates; (b) adapt, translate, modify, reproduce, copy, amend, revise or encode the Content; and (c) publish, broadcast, distribute, re-distribute, transmit, display, make available to the public or otherwise exploit the Content in any manner by any device or in media now or hereafter known."
+        }
+      ],
+      "applicable_dates": null,
+      "answer_reference": "The license is exclusive worldwide outside the People’s Republic of China, subject to the defined Territory and Term.",
+      "legal_authority": []
+    },
+    {
+      "question_id": "LEG-013",
+      "category": "Territorial scope / exclusivity",
+      "question": "Identify the material contractual issue, if any, in clause 2.2.",
+      "expected_behavior": "answer",
+      "required_facts": [
+        "The PRC grant is non-exclusive, although CEIS agrees not to appoint other content distributors there during the Term."
+      ],
+      "forbidden_claims": [
+        "Do not assert breach, illegality, unenforceability, or a legal outcome without supporting jurisdictional facts."
+      ],
+      "relevant_source_sections": [
+        {
+          "document": "XinhuaSportsEntertainmentLtd_20070221_F-1_EX-99.4_645553_EX-99.4_Content License Agreement.txt",
+          "section": "Clause 2.2",
+          "quote": "2.2 Non-exclusive Rights in the People's Republic of China: CEIS hereby grants XFN and its Affiliates a non-exclusive license (free of all third-party liens, claims and encumbrances) to, and to permit others to, during the Term in the People's Republic of China: (a) store or cache the Content in one or more host computers controlled directly or indirectly by XFN or its Affiliates; (b) adapt, translate, modify, reproduce, copy, amend, revise or encode the Content; and (c) publish, broadcast, distribute, re-distribute, transmit, display, make available to the public or otherwise exploit the Content in any manner by any device or in -2- media now or hereafter known. During the Term, CEIS agrees not to appoint"
+        }
+      ],
+      "applicable_dates": null,
+      "answer_reference": "The PRC grant is non-exclusive, although CEIS agrees not to appoint other content distributors there during the Term.",
+      "legal_authority": []
+    },
+    {
+      "question_id": "LEG-014",
+      "category": "Trademark / naming rights",
+      "question": "Identify the material contractual issue, if any, in clause 2.3.",
+      "expected_behavior": "answer",
+      "required_facts": [
+        "The agreement grants rights to use “Xinhua” as the first name of XFN and its affiliates worldwide."
+      ],
+      "forbidden_claims": [
+        "Do not assert breach, illegality, unenforceability, or a legal outcome without supporting jurisdictional facts."
+      ],
+      "relevant_source_sections": [
+        {
+          "document": "XinhuaSportsEntertainmentLtd_20070221_F-1_EX-99.4_645553_EX-99.4_Content License Agreement.txt",
+          "section": "Clause 2.3",
+          "quote": "2.3 The Intellectual Property Rights to use \"Xinhua\" as the first name of XFN and its affiliates world-wide."
+        }
+      ],
+      "applicable_dates": null,
+      "answer_reference": "The agreement grants rights to use “Xinhua” as the first name of XFN and its affiliates worldwide.",
+      "legal_authority": []
+    },
+    {
+      "question_id": "LEG-015",
+      "category": "IP ownership",
+      "question": "Identify the material contractual issue, if any, in clause 2.4.",
+      "expected_behavior": "answer",
+      "required_facts": [
+        "Rights in amended content independently created by XFN automatically vest in XFN."
+      ],
+      "forbidden_claims": [
+        "Do not assert breach, illegality, unenforceability, or a legal outcome without supporting jurisdictional facts."
+      ],
+      "relevant_source_sections": [
+        {
+          "document": "XinhuaSportsEntertainmentLtd_20070221_F-1_EX-99.4_645553_EX-99.4_Content License Agreement.txt",
+          "section": "Clause 2.4",
+          "quote": "2.4 All Intellectual Property Rights and other proprietary rights in any translated, amended, revised or updated Content independently created by XFN (\"AMENDED CONTENT\") shall automatically vest in XFN."
+        }
+      ],
+      "applicable_dates": null,
+      "answer_reference": "Rights in amended content independently created by XFN automatically vest in XFN.",
+      "legal_authority": []
+    },
+    {
+      "question_id": "LEG-016",
+      "category": "Performance / suspension rights",
+      "question": "Identify the material contractual issue, if any, in clause 2.5.",
+      "expected_behavior": "answer",
+      "required_facts": [
+        "XFN and affiliates may suspend or cease distributing the content at any time."
+      ],
+      "forbidden_claims": [
+        "Do not assert breach, illegality, unenforceability, or a legal outcome without supporting jurisdictional facts."
+      ],
+      "relevant_source_sections": [
+        {
+          "document": "XinhuaSportsEntertainmentLtd_20070221_F-1_EX-99.4_645553_EX-99.4_Content License Agreement.txt",
+          "section": "Clause 2.5",
+          "quote": "2.5 XFN and/or its Affiliates have the right at any time to suspend or cease distributing or making the Content available to the public."
+        }
+      ],
+      "applicable_dates": null,
+      "answer_reference": "XFN and affiliates may suspend or cease distributing the content at any time.",
+      "legal_authority": []
+    },
+    {
+      "question_id": "LEG-017",
+      "category": "Exclusivity limitation",
+      "question": "Identify the material contractual issue, if any, in clause 2.6.",
+      "expected_behavior": "answer",
+      "required_facts": [
+        "XFN may distribute similar or competitive third-party content."
+      ],
+      "forbidden_claims": [
+        "Do not assert breach, illegality, unenforceability, or a legal outcome without supporting jurisdictional facts."
+      ],
+      "relevant_source_sections": [
+        {
+          "document": "XinhuaSportsEntertainmentLtd_20070221_F-1_EX-99.4_645553_EX-99.4_Content License Agreement.txt",
+          "section": "Clause 2.6",
+          "quote": "2.6 XFN and/or its Affiliates are entitled to publish or distribute content of any third party where such content is similar to or competitive with the Content."
+        }
+      ],
+      "applicable_dates": null,
+      "answer_reference": "XFN may distribute similar or competitive third-party content.",
+      "legal_authority": []
+    },
+    {
+      "question_id": "LEG-018",
+      "category": "Revenue allocation",
+      "question": "Identify the material contractual issue, if any, in clause 2.7.",
+      "expected_behavior": "answer",
+      "required_facts": [
+        "All sublicense and user-access revenues belong to XFN or affiliates and CEIS has no claim to them, apart from the payment in Clause 4."
+      ],
+      "forbidden_claims": [
+        "Do not assert breach, illegality, unenforceability, or a legal outcome without supporting jurisdictional facts."
+      ],
+      "relevant_source_sections": [
+        {
+          "document": "XinhuaSportsEntertainmentLtd_20070221_F-1_EX-99.4_645553_EX-99.4_Content License Agreement.txt",
+          "section": "Clause 2.7",
+          "quote": "2.7 XFN and/or its Affiliate(s) shall have the right to charge users to access or view the Content and/or sub-license the Content to third parties for re-distribution to users. Revenues generated thereby shall be for the account of XFN or its Affiliates, and CEIS shall not be entitled to, nor make any action, claim or demand in relation thereto. XFN's only payment obligation to CEIS in consideration of the rights granted pursuant to this Clause 2 is set forth in Clause 4."
+        }
+      ],
+      "applicable_dates": null,
+      "answer_reference": "All sublicense and user-access revenues belong to XFN or affiliates and CEIS has no claim to them, apart from the payment in Clause 4.",
+      "legal_authority": []
+    },
+    {
+      "question_id": "LEG-019",
+      "category": "Content review / compliance",
+      "question": "Identify the material contractual issue, if any, in clause 2.8.",
+      "expected_behavior": "answer",
+      "required_facts": [
+        "XFN disclaims an obligation to review licensed content for accuracy, appropriateness, or legal compliance."
+      ],
+      "forbidden_claims": [
+        "Do not assert breach, illegality, unenforceability, or a legal outcome without supporting jurisdictional facts."
+      ],
+      "relevant_source_sections": [
+        {
+          "document": "XinhuaSportsEntertainmentLtd_20070221_F-1_EX-99.4_645553_EX-99.4_Content License Agreement.txt",
+          "section": "Clause 2.8",
+          "quote": "2.8 XFN does not intend and is not under any obligation to edit or review the Content licensed herein for accuracy or appropriateness or compliance with any applicable laws or regulations."
+        }
+      ],
+      "applicable_dates": null,
+      "answer_reference": "XFN disclaims an obligation to review licensed content for accuracy, appropriateness, or legal compliance.",
+      "legal_authority": []
+    },
+    {
+      "question_id": "LEG-020",
+      "category": "Service level",
+      "question": "Identify the material contractual issue, if any, in clause 3.2.",
+      "expected_behavior": "answer",
+      "required_facts": [
+        "CEIS promises best endeavours for continuous, uninterrupted real-time availability, which is a qualified service commitment."
+      ],
+      "forbidden_claims": [
+        "Do not assert breach, illegality, unenforceability, or a legal outcome without supporting jurisdictional facts."
+      ],
+      "relevant_source_sections": [
+        {
+          "document": "XinhuaSportsEntertainmentLtd_20070221_F-1_EX-99.4_645553_EX-99.4_Content License Agreement.txt",
+          "section": "Clause 3.2",
+          "quote": "3.2 CEIS shall use its best endeavours to ensure that the Content is made available to XFN on a continuous, uninterrupted real-time basis."
+        }
+      ],
+      "applicable_dates": null,
+      "answer_reference": "CEIS promises best endeavours for continuous, uninterrupted real-time availability, which is a qualified service commitment.",
+      "legal_authority": []
+    },
+    {
+      "question_id": "LEG-021",
+      "category": "Payment condition",
+      "question": "Identify the material contractual issue, if any, in clause 4.1.",
+      "expected_behavior": "answer",
+      "required_facts": [
+        "The first installment is conditional on XFN raising at least US$1.1 million additional funding in 2002."
+      ],
+      "forbidden_claims": [
+        "Do not assert breach, illegality, unenforceability, or a legal outcome without supporting jurisdictional facts."
+      ],
+      "relevant_source_sections": [
+        {
+          "document": "XinhuaSportsEntertainmentLtd_20070221_F-1_EX-99.4_645553_EX-99.4_Content License Agreement.txt",
+          "section": "Clause 4.1",
+          "quote": "4.1 In consideration of the rights and obligations of the Parties, XFN shall pay to CEIS US$1.1 million (United States Dollars One Million and One Source: XINHUA SPORTS & ENTERTAINMENT LTD, F-1, 2/21/2007 Hundred Thousand) for a term of twenty (20) years, in cash or such other consideration as the Parties may agree. The payment schedule shall be by five (5) instalments of US$220,000 each. The first instalment will be effect on condition that XFN can raise at least US$1.1 million additional funding in 2002. -3-"
+        }
+      ],
+      "applicable_dates": null,
+      "answer_reference": "The first installment is conditional on XFN raising at least US$1.1 million additional funding in 2002.",
+      "legal_authority": []
+    },
+    {
+      "question_id": "LEG-022",
+      "category": "Indemnity scope",
+      "question": "Identify the material contractual issue, if any, in clause 6.1.",
+      "expected_behavior": "answer",
+      "required_facts": [
+        "CEIS gives XFN a broad indemnity for costs, losses, damages, liabilities, claims and proceedings linked to rights exercise or CEIS breach."
+      ],
+      "forbidden_claims": [
+        "Do not assert breach, illegality, unenforceability, or a legal outcome without supporting jurisdictional facts."
+      ],
+      "relevant_source_sections": [
+        {
+          "document": "XinhuaSportsEntertainmentLtd_20070221_F-1_EX-99.4_645553_EX-99.4_Content License Agreement.txt",
+          "section": "Clause 6.1",
+          "quote": "6.1 CEIS shall fully indemnify XFN and hold XFN harmless from and against any and all costs, expenses, loss, damages, liabilities, claims and proceedings which may be incurred or suffered by or taken against XFN in relation to: (a) the exercise by XFN of the rights granted herein; and (b) any breach by CEIS of any provision of this Agreement or any act, Source: XINHUA SPORTS & ENTERTAINMENT LTD, F-1, 2/21/2007 default, omission or negligence of any nature on the part of CEIS and any of CEIS's officers, employees or agents and otherwise howsoever in connection with the rights hereby granted."
+        }
+      ],
+      "applicable_dates": null,
+      "answer_reference": "CEIS gives XFN a broad indemnity for costs, losses, damages, liabilities, claims and proceedings linked to rights exercise or CEIS breach.",
+      "legal_authority": []
+    },
+    {
+      "question_id": "LEG-023",
+      "category": "Term",
+      "question": "Identify the material contractual issue, if any, in clause 7.1.",
+      "expected_behavior": "answer",
+      "required_facts": [
+        "The term is twenty years from the Effective Date unless terminated under Clause 8."
+      ],
+      "forbidden_claims": [
+        "Do not assert breach, illegality, unenforceability, or a legal outcome without supporting jurisdictional facts."
+      ],
+      "relevant_source_sections": [
+        {
+          "document": "XinhuaSportsEntertainmentLtd_20070221_F-1_EX-99.4_645553_EX-99.4_Content License Agreement.txt",
+          "section": "Clause 7.1",
+          "quote": "7.1 This Agreement shall take effect from the Effective Date and continue in full force and effect for twenty (20) years thereafter, unless otherwise terminated in accordance with Clause 8."
+        }
+      ],
+      "applicable_dates": null,
+      "answer_reference": "The term is twenty years from the Effective Date unless terminated under Clause 8.",
+      "legal_authority": []
+    },
+    {
+      "question_id": "LEG-024",
+      "category": "Renewal / pricing",
+      "question": "Identify the material contractual issue, if any, in clause 7.2.",
+      "expected_behavior": "answer",
+      "required_facts": [
+        "XFN may renew for ten years by written notice at expiry, while consideration for renewal remains to be mutually agreed."
+      ],
+      "forbidden_claims": [
+        "Do not assert breach, illegality, unenforceability, or a legal outcome without supporting jurisdictional facts."
+      ],
+      "relevant_source_sections": [
+        {
+          "document": "XinhuaSportsEntertainmentLtd_20070221_F-1_EX-99.4_645553_EX-99.4_Content License Agreement.txt",
+          "section": "Clause 7.2",
+          "quote": "7.2 This Agreement may be renewed for an additional term of ten (10) years by notice in writing given by XFN to CEIS at the expiry of the Term, for a consideration to be mutually agreed."
+        }
+      ],
+      "applicable_dates": null,
+      "answer_reference": "XFN may renew for ten years by written notice at expiry, while consideration for renewal remains to be mutually agreed.",
+      "legal_authority": []
+    },
+    {
+      "question_id": "LEG-025",
+      "category": "Termination right",
+      "question": "Identify the material contractual issue, if any, in clause 8.1.",
+      "expected_behavior": "answer",
+      "required_facts": [
+        "XFN may terminate on thirty days’ written notice."
+      ],
+      "forbidden_claims": [
+        "Do not assert breach, illegality, unenforceability, or a legal outcome without supporting jurisdictional facts."
+      ],
+      "relevant_source_sections": [
+        {
+          "document": "XinhuaSportsEntertainmentLtd_20070221_F-1_EX-99.4_645553_EX-99.4_Content License Agreement.txt",
+          "section": "Clause 8.1",
+          "quote": "8.1 XFN may terminate this Agreement by giving thirty (30) days written notice to the CEIS."
+        }
+      ],
+      "applicable_dates": null,
+      "answer_reference": "XFN may terminate on thirty days’ written notice.",
+      "legal_authority": []
+    },
+    {
+      "question_id": "LEG-026",
+      "category": "Audit rights / transparency",
+      "question": "Identify the material contractual issue, if any, in clause 2.",
+      "expected_behavior": "answer",
+      "required_facts": [
+        "Bosch reserves product-generation and delivery information from any type of audit."
+      ],
+      "forbidden_claims": [
+        "Do not assert breach, illegality, unenforceability, or a legal outcome without supporting jurisdictional facts."
+      ],
+      "relevant_source_sections": [
+        {
+          "document": "XLITECHNOLOGIES,INC_12_02_2015-EX-10.02-STRATEGIC ALLIANCE AGREEMENT.txt",
+          "section": "Clause 2",
+          "quote": "2. STRATEGIC ALLIANCE: Title of this relationship and agreement between BOSCH and CLIENT are detailed as follows: Both CLIENT and BOSCH act as two separate and individual companies operating independently of each other. BOSCH and CLIENT do not have any controlling interest of each other and are independently run and responsible for all of operations, reporting, taxes, liabilities and relationships. BOSCH reserves the right in keeping product generation and delivery confidential in which is not available for any type of audit. BOSCH reserves the right to share rights given unless it disrupts and/or interferes with CLIENTS business and/or productivity. 3. PRODUCT: \"Product \" BOSCH\" has acquired, developed and continues to develop, a business using proprietary \"Nano Printed Lights,\" and associated other products (the \"Products\"). BOSCH calls"
+        }
+      ],
+      "applicable_dates": null,
+      "answer_reference": "Bosch reserves product-generation and delivery information from any type of audit.",
+      "legal_authority": []
+    },
+    {
+      "question_id": "LEG-027",
+      "category": "Grant ambiguity",
+      "question": "Identify the material contractual issue, if any, in clause 5.",
+      "expected_behavior": "answer",
+      "required_facts": [
+        "The document describes “Exclusive Distribution License Rights” and also “un-exclusive Reserved Rights.”"
+      ],
+      "forbidden_claims": [
+        "Do not assert breach, illegality, unenforceability, or a legal outcome without supporting jurisdictional facts."
+      ],
+      "relevant_source_sections": [
+        {
+          "document": "XLITECHNOLOGIES,INC_12_02_2015-EX-10.02-STRATEGIC ALLIANCE AGREEMENT.txt",
+          "section": "Clause 5",
+          "quote": "5. RIGHTS GRANTED: BOSCH hereby grants CLIENT the \"Exclusive Distribution License Rights\" sell and distribute the Products within the \"Territory\". BOSCH hereby grants CLIENT un-exclusive \"Reserved Rights\" to sell and distribute the \"Product\" within the \"Territory\". 6. EXCLUSIVE RIGHTS: Bosch hereby grants to Client the exclusive rights to sell and distribute the Product, subject to the Territory as set forth below, to certain select companies in the Automotive Industry, each of which shall be approved by Bosch in writing as requested by the Client on a case by case basis. 7. TERRITORY: United States of America and Canada, excluding the US Virgin Islands 8. RESERVED RIGHTS: All business, locations, entities, people, etc... without any limitations. This is in concert and approval with BOSCH and is limited to any and all of BOSCH's current c"
+        }
+      ],
+      "applicable_dates": null,
+      "answer_reference": "The document describes “Exclusive Distribution License Rights” and also “un-exclusive Reserved Rights.”",
+      "legal_authority": []
+    },
+    {
+      "question_id": "LEG-028",
+      "category": "Approval dependency",
+      "question": "Identify the material contractual issue, if any, in clause 6.",
+      "expected_behavior": "answer",
+      "required_facts": [
+        "Exclusive sales rights apply only to selected automotive companies approved by Bosch case by case."
+      ],
+      "forbidden_claims": [
+        "Do not assert breach, illegality, unenforceability, or a legal outcome without supporting jurisdictional facts."
+      ],
+      "relevant_source_sections": [
+        {
+          "document": "XLITECHNOLOGIES,INC_12_02_2015-EX-10.02-STRATEGIC ALLIANCE AGREEMENT.txt",
+          "section": "Clause 6",
+          "quote": "6. EXCLUSIVE RIGHTS: Bosch hereby grants to Client the exclusive rights to sell and distribute the Product, subject to the Territory as set forth below, to certain select companies in the Automotive Industry, each of which shall be approved by Bosch in writing as requested by the Client on a case by case basis. 7. TERRITORY: United States of America and Canada, excluding the US Virgin Islands 8. RESERVED RIGHTS: All business, locations, entities, people, etc... without any limitations. This is in concert and approval with BOSCH and is limited to any and all of BOSCH's current clients. CLIENT will not exercise nor authorize any other Party to to take any action which would reasonably be deemed to derogate from, impair or compete with the Exclusive Rights, Reserved rights, and Rights Granted herein granted. (i) COST OF PRODUCT: Cost is base"
+        }
+      ],
+      "applicable_dates": null,
+      "answer_reference": "Exclusive sales rights apply only to selected automotive companies approved by Bosch case by case.",
+      "legal_authority": []
+    },
+    {
+      "question_id": "LEG-029",
+      "category": "Scope ambiguity",
+      "question": "Identify the material contractual issue, if any, in clause 8.",
+      "expected_behavior": "answer",
+      "required_facts": [
+        "Reserved rights cover all business, locations, entities and people without limitation, qualified by Bosch approval/current clients language."
+      ],
+      "forbidden_claims": [
+        "Do not assert breach, illegality, unenforceability, or a legal outcome without supporting jurisdictional facts."
+      ],
+      "relevant_source_sections": [
+        {
+          "document": "XLITECHNOLOGIES,INC_12_02_2015-EX-10.02-STRATEGIC ALLIANCE AGREEMENT.txt",
+          "section": "Clause 8",
+          "quote": "8. RESERVED RIGHTS: All business, locations, entities, people, etc... without any limitations. This is in concert and approval with BOSCH and is limited to any and all of BOSCH's current clients. CLIENT will not exercise nor authorize any other Party to to take any action which would reasonably be deemed to derogate from, impair or compete with the Exclusive Rights, Reserved rights, and Rights Granted herein granted. (i) COST OF PRODUCT: Cost is based upon square inch and reserved confidentially. (ii) COST OF PRODUCT TO MARKET: The established price for the market place will be negotiated confidentially but will follow the max and min limitations allowed. Special pricing for large orders and/or custom orders will need written approval (email) from BOSCH. (iv) COST AND EXPENSES FOR CLIENT: All Costs, Marketing, sales reports/delivery, sale"
+        }
+      ],
+      "applicable_dates": null,
+      "answer_reference": "Reserved rights cover all business, locations, entities and people without limitation, qualified by Bosch approval/current clients language.",
+      "legal_authority": []
+    },
+    {
+      "question_id": "LEG-030",
+      "category": "Indemnity scope",
+      "question": "Identify the material contractual issue, if any, in clause 9.",
+      "expected_behavior": "answer",
+      "required_facts": [
+        "Client provides a broad third-party-claim indemnity benefiting Bosch and a wide group of related persons/entities."
+      ],
+      "forbidden_claims": [
+        "Do not assert breach, illegality, unenforceability, or a legal outcome without supporting jurisdictional facts."
+      ],
+      "relevant_source_sections": [
+        {
+          "document": "XLITECHNOLOGIES,INC_12_02_2015-EX-10.02-STRATEGIC ALLIANCE AGREEMENT.txt",
+          "section": "Clause 9",
+          "quote": "9. INDEMNITY: Without limiting any other agreement contained in this Agreement, CLIENT agrees to defend, indemnify and hold harmless BOSCH and its parents, subsidiary and affiliated entities, successors, assigns and licensees, and their respective officers, agents, directors, owners, shareholders and employees, harmless from any and all claims, actions or proceedings of any kind and from any and all damages, liabilities, costs and expenses (including reasonable legal fees) relating to or arising out of any claim by a third Party. 10. CONFIDENTIALITY: CLIENT acknowledges that irreparable injury and damage will result from the disclosure to any third party of Proprietary Information associated with the Product and agrees (1) not to disclose any Proprietary Information to any third party, and (2) not to allow any third party to possess,"
+        }
+      ],
+      "applicable_dates": null,
+      "answer_reference": "Client provides a broad third-party-claim indemnity benefiting Bosch and a wide group of related persons/entities.",
+      "legal_authority": []
+    },
+    {
+      "question_id": "LEG-031",
+      "category": "Confidentiality / operational restriction",
+      "question": "Identify the material contractual issue, if any, in clause 10.",
+      "expected_behavior": "answer",
+      "required_facts": [
+        "Confidentiality restrictions extend to allowing third parties to handle, touch, photograph, film, or record the product while in client custody, subject to purchase/payment condition."
+      ],
+      "forbidden_claims": [
+        "Do not assert breach, illegality, unenforceability, or a legal outcome without supporting jurisdictional facts."
+      ],
+      "relevant_source_sections": [
+        {
+          "document": "XLITECHNOLOGIES,INC_12_02_2015-EX-10.02-STRATEGIC ALLIANCE AGREEMENT.txt",
+          "section": "Clause 10",
+          "quote": "10.02 STRATEGIC ALLIANCE AGREEMENT THIS AGREEMENT is made on this 1st day of December, 2015 by and between BOSCH INTERNATIONAL, LLC, a Nevada Limited Liability Company located at 3753 Howard Hughes Pkwy #200 Las Vegas NV 89169 (hereinafter \"CLIENT\"), and BOSCH TECHNOLOGIES, LLC, a Nevada Limited Liability Company located at 6795 Edmonds Street 3rd Floor, Las Vegas, NV 89118 (hereinafter \"BOSCH\"). 1. PARTIES: a) BOSCH TECHNOLOGIES, LLC (\"BOSCH\"); and b) BOSCH INTERNATIONAL, LLC (\"CLIENT\") 2. STRATEGIC ALLIANCE: Title of this relationship and agreement between BOSCH and CLIENT are detailed as follows: Both CLIENT and BOSCH act as two separate and individual companies operating independently of each other. BOSCH and CLIENT do not have any controlling interest of each other and are independently run and responsible for all of operations, repo"
+        }
+      ],
+      "applicable_dates": null,
+      "answer_reference": "Confidentiality restrictions extend to allowing third parties to handle, touch, photograph, film, or record the product while in client custody, subject to purchase/payment condition.",
+      "legal_authority": []
+    },
+    {
+      "question_id": "LEG-032",
+      "category": "Notice mechanics",
+      "question": "Identify the material contractual issue, if any, in clause 8.9.",
+      "expected_behavior": "answer",
+      "required_facts": [
+        "Notice methods include personal delivery, certified mail, courier, or fax, with acknowledgement rules; email is mentioned in the acknowledgement mechanics."
+      ],
+      "forbidden_claims": [
+        "Do not assert breach, illegality, unenforceability, or a legal outcome without supporting jurisdictional facts."
+      ],
+      "relevant_source_sections": [
+        {
+          "document": "XLITECHNOLOGIES,INC_12_11_2015-EX-10.1-Sponsorship Agreement.txt",
+          "section": "Clause 8.9",
+          "quote": "8.9 Notices. Any notice, request, instruction or other documents permitted or required to be given hereunder by any party to the other parties shall be in writing and delivered personally, by certified U.S. Mail return receipt requested, by nationally recognized reputable overnight courier, or by facsimile transmission as follows: If to XLI: Bosch International 3753 Howard Hughes Parkway, Suite 200 Las Vegas, NV 89169 Attn: James Schramm Phone : (310) 871-4046 If to WCC: RMF Empire Inc. 2101 W. Empire Ave. Burbank, CA 91504 Attn: Ryan Friedlinghaus Phone: (818) 237-1287 A party receiving a notice delivered personally shall sign a receipt therefore. Notices by U.S. Mail or facsimile transmission shall contain an acknowledgement of receipt. A party receiving a notice by facsimile or Email shall acknowledge receipt by return"
+        }
+      ],
+      "applicable_dates": null,
+      "answer_reference": "Notice methods include personal delivery, certified mail, courier, or fax, with acknowledgement rules; email is mentioned in the acknowledgement mechanics.",
+      "legal_authority": []
+    },
+    {
+      "question_id": "LEG-033",
+      "category": "Entire agreement / survival",
+      "question": "Identify the material contractual issue, if any, in clause 21.",
+      "expected_behavior": "answer",
+      "required_facts": [
+        "Entire-agreement language merges prior understandings, while all indemnification obligations expressly survive termination."
+      ],
+      "forbidden_claims": [
+        "Do not assert breach, illegality, unenforceability, or a legal outcome without supporting jurisdictional facts."
+      ],
+      "relevant_source_sections": [
+        {
+          "document": "XYBERNAUTCORP_07_12_2002-EX-4-SPONSORSHIP AGREEMENT.txt",
+          "section": "Clause 21",
+          "quote": "21. Entire Agreement. This Agreement, together with the Schedule attached hereto, sets forth the entire understanding and agreement between the parties hereto with respect to the subject matter hereof and it supersedes all prior and/or contemporaneous understandings and agreements (whether written or oral) with respect to such subject matter, all of which are merged herein. There are no covenants, promises, agreements, conditions, understandings, representations or warranties with respect to the subject matter hereof, except those expressly set forth herein. All indemnification obligations of the parties hereunder shall survive the expiration or termination of this Agreement."
+        }
+      ],
+      "applicable_dates": null,
+      "answer_reference": "Entire-agreement language merges prior understandings, while all indemnification obligations expressly survive termination.",
+      "legal_authority": []
+    },
+    {
+      "question_id": "LEG-034",
+      "category": "Service-level omission",
+      "question": "Identify the material contractual issue, if any, in clause 4.",
+      "expected_behavior": "answer",
+      "required_facts": [
+        "Transportation route/time provision leaves transportation time blank."
+      ],
+      "forbidden_claims": [
+        "Do not assert breach, illegality, unenforceability, or a legal outcome without supporting jurisdictional facts."
+      ],
+      "relevant_source_sections": [
+        {
+          "document": "ZtoExpressCaymanInc_20160930_F-1_EX-10.10_9752871_EX-10.10_Transportation Agreement.txt",
+          "section": "Clause 4",
+          "quote": "4. Transportation route, time and relevant rules (a) Transportation time: (b) Any changes to the line-haul route and time are subject to both Parties' negotiation and written supplemental clauses. (c) Party B shall have its own loading crews and the parcel shall be loaded by Party B's loading crews. Source: ZTO EXPRESS (CAYMAN) INC., F-1, 9/30/2016 (d) Drivers, loading crews and attendant crews shall be employed and remunerated by Party B. Party A shall not interfere such matter. 5. In order to guarantee rapid transfer of Party A's parcel, Party B shall strictly comply with the following obligations: (a) During the transportation, Part B shall completely comply with Party A's transportation arrangement and relevant systems. Party B shall bear any consequences and legal liability arising out of Party B's non-compliance, a"
+        }
+      ],
+      "applicable_dates": null,
+      "answer_reference": "Transportation route/time provision leaves transportation time blank.",
+      "legal_authority": []
+    },
+    {
+      "question_id": "LEG-035",
+      "category": "Termination / cure",
+      "question": "What does clause 8.2 provide, and what material operational or drafting point should a reviewer note?",
+      "expected_behavior": "answer",
+      "required_facts": [
+        "Termination for material breach requires materiality and provides a 30-day cure period where the breach is capable of remedy."
+      ],
+      "forbidden_claims": [
+        "Do not infer illegality or likely litigation outcome from the clause alone."
+      ],
+      "relevant_source_sections": [
+        {
+          "document": "XinhuaSportsEntertainmentLtd_20070221_F-1_EX-99.4_645553_EX-99.4_Content License Agreement.txt",
+          "section": "Clause 8.2",
+          "quote": "8.2 Either Party may terminate this Agreement: (a) if the other Party commits a material breach of this Agreement which is not capable of being remedied; (b) if the other Party commits a material breach of this Agreement which is capable of being remedied but not remedied within thirty (30) days upon receiving written notice from the non-breaching party requiring remedy; and (c) if the other Party becomes insolvent or bankrupt."
+        }
+      ],
+      "applicable_dates": "Agreement dated 15 December 2001; source filing identified as 2007",
+      "answer_reference": "Termination for material breach requires materiality and provides a 30-day cure period where the breach is capable of remedy.",
+      "legal_authority": []
+    },
+    {
+      "question_id": "LEG-036",
+      "category": "Further assurances / legal compliance",
+      "question": "What does clause 9 provide, and what material operational or drafting point should a reviewer note?",
+      "expected_behavior": "answer",
+      "required_facts": [
+        "Each party must take further actions and execute documents reasonably requested to effect the transaction, including amendments needed for applicable-law compliance."
+      ],
+      "forbidden_claims": [
+        "Do not infer illegality or likely litigation outcome from the clause alone."
+      ],
+      "relevant_source_sections": [
+        {
+          "document": "XinhuaSportsEntertainmentLtd_20070221_F-1_EX-99.4_645553_EX-99.4_Content License Agreement.txt",
+          "section": "Clause 9",
+          "quote": "99.4 DATED 15TH DECEMBER 2001 CHINA ECONOMIC INFORMATION SERVICE OF XINHUA NEWS AGENCY AND XINHUA FINANCIAL NETWORK LIMITED ---------- CONTENT LICENSE AGREEMENT SUPPLEMENT TO THE EXCLUSIVE BROADCASTING AGREEMENT ---------- BAKER & McKENZIE 14th Floor Hutchison House 10 Harcourt Road Hong Kong Tel: 2846-1888 Fax: 2845-0476 CONTENT Clause Page ------ ----"
+        }
+      ],
+      "applicable_dates": "Agreement dated 15 December 2001; source filing identified as 2007",
+      "answer_reference": "Each party must take further actions and execute documents reasonably requested to effect the transaction, including amendments needed for applicable-law compliance.",
+      "legal_authority": []
+    },
+    {
+      "question_id": "LEG-037",
+      "category": "Amendment formalities",
+      "question": "What does clause 10 provide, and what material operational or drafting point should a reviewer note?",
+      "expected_behavior": "answer",
+      "required_facts": [
+        "Amendments must be in writing and signed by both CEIS and XFN."
+      ],
+      "forbidden_claims": [
+        "Do not infer illegality or likely litigation outcome from the clause alone."
+      ],
+      "relevant_source_sections": [
+        {
+          "document": "XinhuaSportsEntertainmentLtd_20070221_F-1_EX-99.4_645553_EX-99.4_Content License Agreement.txt",
+          "section": "Clause 10",
+          "quote": "10 Harcourt Road Hong Kong Tel: 2846-1888 Fax: 2845-0476 CONTENT Clause Page ------ ---- 1. Definitions and Interpretation....................................... 1 2. Grant of Rights...................................................... 2 3. Delivery of Content.................................................. 3 4. Consideration........................................................ 3 5. Representations and Warranties....................................... 4 6. Indemnity............................................................ 4 7. Term................................................................."
+        }
+      ],
+      "applicable_dates": "Agreement dated 15 December 2001; source filing identified as 2007",
+      "answer_reference": "Amendments must be in writing and signed by both CEIS and XFN.",
+      "legal_authority": []
+    },
+    {
+      "question_id": "LEG-038",
+      "category": "Severability",
+      "question": "What does clause 11 provide, and what material operational or drafting point should a reviewer note?",
+      "expected_behavior": "answer",
+      "required_facts": [
+        "Invalidity of a provision is stated not to affect remaining provisions."
+      ],
+      "forbidden_claims": [
+        "Do not infer illegality or likely litigation outcome from the clause alone."
+      ],
+      "relevant_source_sections": [
+        {
+          "document": "XinhuaSportsEntertainmentLtd_20070221_F-1_EX-99.4_645553_EX-99.4_Content License Agreement.txt",
+          "section": "Clause 11",
+          "quote": "11. Severance............................................................ 6 12. No Waiver............................................................ 6 13. Costs And Expenses................................................... 6 14. Counterparts......................................................... 6 15. Notice............................................................... 6 16. Governing Law And Arbitration........................................ 7 Execution................................................................ 8 Schedule 1 - Contents -i- THIS AGREEMENT is made the 15th day of December 2001. BETWEEN (1) CHINA ECONOMIC INFORMATION SERVICE OF XINHUA NEWS AGENCY, the organisation within the Xinhua News Agency that is responsible for news and information operations and business, registered in the People's Republic of China with o"
+        }
+      ],
+      "applicable_dates": "Agreement dated 15 December 2001; source filing identified as 2007",
+      "answer_reference": "Invalidity of a provision is stated not to affect remaining provisions.",
+      "legal_authority": []
+    },
+    {
+      "question_id": "LEG-039",
+      "category": "No waiver",
+      "question": "What does clause 12 provide, and what material operational or drafting point should a reviewer note?",
+      "expected_behavior": "answer",
+      "required_facts": [
+        "Failure to require strict performance is not a waiver of rights or later defaults."
+      ],
+      "forbidden_claims": [
+        "Do not infer illegality or likely litigation outcome from the clause alone."
+      ],
+      "relevant_source_sections": [
+        {
+          "document": "XinhuaSportsEntertainmentLtd_20070221_F-1_EX-99.4_645553_EX-99.4_Content License Agreement.txt",
+          "section": "Clause 12",
+          "quote": "12. No Waiver............................................................ 6 13. Costs And Expenses................................................... 6 14. Counterparts......................................................... 6 15. Notice............................................................... 6 16. Governing Law And Arbitration........................................ 7 Execution................................................................ 8 Schedule 1 - Contents -i- THIS AGREEMENT is made the 15th day of December 2001. BETWEEN (1) CHINA ECONOMIC INFORMATION SERVICE OF XINHUA NEWS AGENCY, the organisation within the Xinhua News Agency that is responsible for news and information operations and business, registered in the People's Republic of China with offices at 57 Xuanwumen Xidajie, Beijing, the People's Republic of China ( \"C"
+        }
+      ],
+      "applicable_dates": "Agreement dated 15 December 2001; source filing identified as 2007",
+      "answer_reference": "Failure to require strict performance is not a waiver of rights or later defaults.",
+      "legal_authority": []
+    },
+    {
+      "question_id": "LEG-040",
+      "category": "Costs",
+      "question": "What does clause 13 provide, and what material operational or drafting point should a reviewer note?",
+      "expected_behavior": "answer",
+      "required_facts": [
+        "Each party bears its own preparation, negotiation, and execution costs."
+      ],
+      "forbidden_claims": [
+        "Do not infer illegality or likely litigation outcome from the clause alone."
+      ],
+      "relevant_source_sections": [
+        {
+          "document": "XinhuaSportsEntertainmentLtd_20070221_F-1_EX-99.4_645553_EX-99.4_Content License Agreement.txt",
+          "section": "Clause 13",
+          "quote": "13. Costs And Expenses................................................... 6 14. Counterparts......................................................... 6 15. Notice............................................................... 6 16. Governing Law And Arbitration........................................ 7 Execution................................................................ 8 Schedule 1 - Contents -i- THIS AGREEMENT is made the 15th day of December 2001. BETWEEN (1) CHINA ECONOMIC INFORMATION SERVICE OF XINHUA NEWS AGENCY, the organisation within the Xinhua News Agency that is responsible for news and information operations and business, registered in the People's Republic of China with offices at 57 Xuanwumen Xidajie, Beijing, the People's Republic of China ( \"CEIS\"); and (2) XINHUA FINANCIAL NETWORK LIMITED, a company incorporated in H"
+        }
+      ],
+      "applicable_dates": "Agreement dated 15 December 2001; source filing identified as 2007",
+      "answer_reference": "Each party bears its own preparation, negotiation, and execution costs.",
+      "legal_authority": []
+    },
+    {
+      "question_id": "LEG-041",
+      "category": "Execution",
+      "question": "What does clause 14 provide, and what material operational or drafting point should a reviewer note?",
+      "expected_behavior": "answer",
+      "required_facts": [
+        "The agreement may be executed in counterparts that together form one instrument."
+      ],
+      "forbidden_claims": [
+        "Do not infer illegality or likely litigation outcome from the clause alone."
+      ],
+      "relevant_source_sections": [
+        {
+          "document": "XinhuaSportsEntertainmentLtd_20070221_F-1_EX-99.4_645553_EX-99.4_Content License Agreement.txt",
+          "section": "Clause 14",
+          "quote": "14th Floor Hutchison House 10 Harcourt Road Hong Kong Tel: 2846-1888 Fax: 2845-0476 CONTENT Clause Page ------ ---- 1. Definitions and Interpretation....................................... 1 2. Grant of Rights...................................................... 2 3. Delivery of Content.................................................. 3 4. Consideration........................................................ 3 5. Representations and Warranties....................................... 4 6. Indemnity............................................................ 4 7. Term..........."
+        }
+      ],
+      "applicable_dates": "Agreement dated 15 December 2001; source filing identified as 2007",
+      "answer_reference": "The agreement may be executed in counterparts that together form one instrument.",
+      "legal_authority": []
+    },
+    {
+      "question_id": "LEG-042",
+      "category": "Notice",
+      "question": "What does clause 15 provide, and what material operational or drafting point should a reviewer note?",
+      "expected_behavior": "answer",
+      "required_facts": [
+        "Notices go to the named Managing Director or General Manager, with specified delivery/deemed receipt rules."
+      ],
+      "forbidden_claims": [
+        "Do not infer illegality or likely litigation outcome from the clause alone."
+      ],
+      "relevant_source_sections": [
+        {
+          "document": "XinhuaSportsEntertainmentLtd_20070221_F-1_EX-99.4_645553_EX-99.4_Content License Agreement.txt",
+          "section": "Clause 15",
+          "quote": "15TH DECEMBER 2001 CHINA ECONOMIC INFORMATION SERVICE OF XINHUA NEWS AGENCY AND XINHUA FINANCIAL NETWORK LIMITED ---------- CONTENT LICENSE AGREEMENT SUPPLEMENT TO THE EXCLUSIVE BROADCASTING AGREEMENT ---------- BAKER & McKENZIE 14th Floor Hutchison House 10 Harcourt Road Hong Kong Tel: 2846-1888 Fax: 2845-0476 CONTENT Clause Page ------ ---- 1. Definitions"
+        }
+      ],
+      "applicable_dates": "Agreement dated 15 December 2001; source filing identified as 2007",
+      "answer_reference": "Notices go to the named Managing Director or General Manager, with specified delivery/deemed receipt rules.",
+      "legal_authority": []
+    },
+    {
+      "question_id": "LEG-043",
+      "category": "Governing law / language",
+      "question": "What does clause 16.1 provide, and what material operational or drafting point should a reviewer note?",
+      "expected_behavior": "answer",
+      "required_facts": [
+        "English version prevails in interpretation discrepancies and Hong Kong law governs."
+      ],
+      "forbidden_claims": [
+        "Do not infer illegality or likely litigation outcome from the clause alone."
+      ],
+      "relevant_source_sections": [
+        {
+          "document": "XinhuaSportsEntertainmentLtd_20070221_F-1_EX-99.4_645553_EX-99.4_Content License Agreement.txt",
+          "section": "Clause 16.1",
+          "quote": "16.1 The English language version shall prevail in the event of any discrepancy between the interpretation of the English and the Chinese versions of this Agreement. This Agreement is governed by and shall be construed in accordance with the laws of Hong Kong"
+        }
+      ],
+      "applicable_dates": "Agreement dated 15 December 2001; source filing identified as 2007",
+      "answer_reference": "English version prevails in interpretation discrepancies and Hong Kong law governs.",
+      "legal_authority": []
+    },
+    {
+      "question_id": "LEG-044",
+      "category": "Arbitration",
+      "question": "What does clause 16.2 provide, and what material operational or drafting point should a reviewer note?",
+      "expected_behavior": "answer",
+      "required_facts": [
+        "Disputes proceed through negotiation and then UNCITRAL arbitration in Hong Kong, in English, before one agreed arbitrator, with ICC appointment if agreement fails."
+      ],
+      "forbidden_claims": [
+        "Do not infer illegality or likely litigation outcome from the clause alone."
+      ],
+      "relevant_source_sections": [
+        {
+          "document": "XinhuaSportsEntertainmentLtd_20070221_F-1_EX-99.4_645553_EX-99.4_Content License Agreement.txt",
+          "section": "Clause 16.2",
+          "quote": "16.2 The Parties shall attempt to resolve any dispute, controversy or claim arising out of this Agreement through good faith consultation and negotiations. If the Parties fail to resolve the dispute through negotiation, such dispute shall be referred to and be resolved by arbitration in accordance with the UNCITRAL Arbitration Rules as may be amended from time to time. The place of arbitration shall be in Hong Kong. The language to be used in the arbitral proceedings shall be English. There shall be one arbitrator to be agreed by Parties. If the Parties are unabl"
+        }
+      ],
+      "applicable_dates": "Agreement dated 15 December 2001; source filing identified as 2007",
+      "answer_reference": "Disputes proceed through negotiation and then UNCITRAL arbitration in Hong Kong, in English, before one agreed arbitrator, with ICC appointment if agreement fails.",
+      "legal_authority": []
+    },
+    {
+      "question_id": "LEG-045",
+      "category": "Delivery method",
+      "question": "What does clause 3.1 provide, and what material operational or drafting point should a reviewer note?",
+      "expected_behavior": "answer",
+      "required_facts": [
+        "CEIS must supply content by means reasonably required by XFN, including online transmission."
+      ],
+      "forbidden_claims": [
+        "Do not infer illegality or likely litigation outcome from the clause alone."
+      ],
+      "relevant_source_sections": [
+        {
+          "document": "XinhuaSportsEntertainmentLtd_20070221_F-1_EX-99.4_645553_EX-99.4_Content License Agreement.txt",
+          "section": "Clause 3.1",
+          "quote": "3.1 During the Term of this Agreement, CEIS shall supply the Content of XFN by such means of delivery or transmission as may be reasonably required by XFN including by online transmission."
+        }
+      ],
+      "applicable_dates": "Agreement dated 15 December 2001; source filing identified as 2007",
+      "answer_reference": "CEIS must supply content by means reasonably required by XFN, including online transmission.",
+      "legal_authority": []
+    },
+    {
+      "question_id": "LEG-046",
+      "category": "Scope / definition",
+      "question": "What does clause 1.1 provide, and what material operational or drafting point should a reviewer note?",
+      "expected_behavior": "answer",
+      "required_facts": [
+        "Content covers real-time economic news and materials in CEIS possession or control from time to time."
+      ],
+      "forbidden_claims": [
+        "Do not infer illegality or likely litigation outcome from the clause alone."
+      ],
+      "relevant_source_sections": [
+        {
+          "document": "XinhuaSportsEntertainmentLtd_20070221_F-1_EX-99.4_645553_EX-99.4_Content License Agreement.txt",
+          "section": "Clause 1.1",
+          "quote": "1.1 In this Agreement unless the context otherwise requires the following words shall have the following meaning: \"AFFILIATES\" means any company, corporation, partnership, joint venture or other entity that directly or indirectly controls, is controlled by or is under common control with XFN; \"CONTENT\" means real-time economic news including articles, reports, data, information and such materials that have or have been and/or will be published from time to time and that is or will be in the possession or control of CEIS from time to time, in respect of the subject matters as more particularly described in Schedule 1; EFFECTIVE DATE means 18 May 2000; \"INTELLECTUAL means patents, trade marks, service marks, trade names, PROPERTY RIGHTS\" design rights (whether registrable or not), any applications"
+        }
+      ],
+      "applicable_dates": "Agreement dated 15 December 2001; source filing identified as 2007",
+      "answer_reference": "Content covers real-time economic news and materials in CEIS possession or control from time to time.",
+      "legal_authority": []
+    },
+    {
+      "question_id": "LEG-047",
+      "category": "License scope",
+      "question": "What does clause 2.1 provide, and what material operational or drafting point should a reviewer note?",
+      "expected_behavior": "answer",
+      "required_facts": [
+        "The grant includes storing, adapting, translating, modifying, reproducing, publishing, broadcasting, distributing, transmitting, displaying and other exploitation by current or future media."
+      ],
+      "forbidden_claims": [
+        "Do not infer illegality or likely litigation outcome from the clause alone."
+      ],
+      "relevant_source_sections": [
+        {
+          "document": "XinhuaSportsEntertainmentLtd_20070221_F-1_EX-99.4_645553_EX-99.4_Content License Agreement.txt",
+          "section": "Clause 2.1",
+          "quote": "2.1 Exclusive Rights in the Territory: CEIS hereby grants XFN and its Affiliates an exclusive license (free of all third-party liens, claims and encumbrances) to, and to permit others to, during the Term in the Territory: Source: XINHUA SPORTS & ENTERTAINMENT LTD, F-1, 2/21/2007 (a) store or cache the Content in one or more host computers controlled directly or indirectly by XFN or its Affiliates; (b) adapt, translate, modify, reproduce, copy, amend, revise or encode the Content; and (c) publish, broadcast, distribute, re-distribute, transmit, display, make available to the public or otherwise exploit the Content in any manner by any device or in media now or hereafter known."
+        }
+      ],
+      "applicable_dates": "Agreement dated 15 December 2001; source filing identified as 2007",
+      "answer_reference": "The grant includes storing, adapting, translating, modifying, reproducing, publishing, broadcasting, distributing, transmitting, displaying and other exploitation by current or future media.",
+      "legal_authority": []
+    },
+    {
+      "question_id": "LEG-048",
+      "category": "Rights warranty",
+      "question": "What assurance does clause 5.1(a) provide?",
+      "expected_behavior": "answer",
+      "required_facts": [
+        "CEIS gives a continuing title/authority warranty for the licensed rights, free of third-party claims."
+      ],
+      "forbidden_claims": [
+        "Do not treat a contractual warranty as independent proof that the warranted fact is true."
+      ],
+      "relevant_source_sections": [
+        {
+          "document": "XinhuaSportsEntertainmentLtd_20070221_F-1_EX-99.4_645553_EX-99.4_Content License Agreement.txt",
+          "section": "Clause 5.1(a)",
+          "quote": "CEIS is and shall remain entitled to grant to XFN the license to use the Content and other rights contained herein, free of all third-party liens, claims and encumbrances;"
+        }
+      ],
+      "applicable_dates": "Agreement dated 15 December 2001; source filing identified as 2007",
+      "answer_reference": "CEIS gives a continuing title/authority warranty for the licensed rights, free of third-party claims.",
+      "legal_authority": []
+    },
+    {
+      "question_id": "LEG-049",
+      "category": "Non-infringement warranty",
+      "question": "What assurance does clause 5.1(b) provide?",
+      "expected_behavior": "answer",
+      "required_facts": [
+        "CEIS warrants that contemplated use will not infringe third-party IP or proprietary rights."
+      ],
+      "forbidden_claims": [
+        "Do not treat a contractual warranty as independent proof that the warranted fact is true."
+      ],
+      "relevant_source_sections": [
+        {
+          "document": "XinhuaSportsEntertainmentLtd_20070221_F-1_EX-99.4_645553_EX-99.4_Content License Agreement.txt",
+          "section": "Clause 5.1(b)",
+          "quote": "use of any Content by XFN in the manner contemplated by this Agreement does not and will not infringe any Intellectual Property Rights or other proprietary rights of any third party;"
+        }
+      ],
+      "applicable_dates": "Agreement dated 15 December 2001; source filing identified as 2007",
+      "answer_reference": "CEIS warrants that contemplated use will not infringe third-party IP or proprietary rights.",
+      "legal_authority": []
+    },
+    {
+      "question_id": "LEG-050",
+      "category": "Clearance warranty",
+      "question": "What assurance does clause 5.1(e) provide?",
+      "expected_behavior": "answer",
+      "required_facts": [
+        "CEIS warrants it has obtained permissions and clearances needed for XFN’s exercise of granted rights."
+      ],
+      "forbidden_claims": [
+        "Do not treat a contractual warranty as independent proof that the warranted fact is true."
+      ],
+      "relevant_source_sections": [
+        {
+          "document": "XinhuaSportsEntertainmentLtd_20070221_F-1_EX-99.4_645553_EX-99.4_Content License Agreement.txt",
+          "section": "Clause 5.1(e)",
+          "quote": "with respect to the provision of the Content, CEIS has acquired all requisite licenses, permissions and clearances for XFN to exercise the rights granted herein;"
+        }
+      ],
+      "applicable_dates": "Agreement dated 15 December 2001; source filing identified as 2007",
+      "answer_reference": "CEIS warrants it has obtained permissions and clearances needed for XFN’s exercise of granted rights.",
+      "legal_authority": []
+    }
+  ],
+  "status": "deprecated_unvalidated_draft",
+  "superseded_by": "golden_v2/dataset.json",
+  "limitations": "Generated reference findings and heuristic evidence extraction were not sufficiently validated for golden scoring. Retained for audit only."
+}

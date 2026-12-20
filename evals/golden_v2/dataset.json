@@ -1,0 +1,2588 @@
+{
+  "dataset_id": "legalaid-golden",
+  "version": "2.0.0",
+  "created_date": "2026-12-20",
+  "source_url": "https://stanfordnlp.github.io/contract-nli/resources/contract-nli.zip",
+  "archive_sha256": "e03fc77bbf8b53e2976a250e81d8a294bc3d5e5fb014521e477dee9340d6287b",
+  "license": "CC-BY-4.0",
+  "selection": "Deterministic category-balanced greedy selection; unique document content per case; 35 development and 15 held-out; original train/test boundary retained",
+  "cases": [
+    {
+      "question_id": "LEG2-001",
+      "split": "development",
+      "category": "Survival of obligations",
+      "document_id": "cnli-133",
+      "document_version": "59d697feb007ed957899126dbb1ae16ff58548a47f5c07cb8ca0add194fd8a05",
+      "question": "Some obligations of Agreement may survive termination of Agreement.",
+      "task": "Classify the hypothesis against the complete contract and cite supporting source sections.",
+      "expected_label": "Entailment",
+      "expected_behavior": "answer",
+      "required_facts": [
+        {
+          "field": "label",
+          "equals": "Entailment"
+        }
+      ],
+      "forbidden_claims": [
+        {
+          "field": "label",
+          "equals": "Contradiction"
+        },
+        {
+          "field": "label",
+          "equals": "NotMentioned"
+        }
+      ],
+      "relevant_source_sections": [
+        "cnli-133:span-0095"
+      ],
+      "evidence": [
+        {
+          "section_id": "cnli-133:span-0095",
+          "start": 13981,
+          "end": 14141,
+          "text": "After that, the Recipient is to continue to protect the information received during the term of this Agreement from unauthorized use or disclosure indefinitely."
+        }
+      ],
+      "applicable_dates": {
+        "as_of": null,
+        "status": "Historical source snapshot; effective dates not independently verified"
+      },
+      "provenance": {
+        "dataset": "ContractNLI",
+        "hypothesis_id": "nda-19",
+        "document_id": 133,
+        "split": "train",
+        "label_status": "Published annotation retained unchanged; no new legal expert review"
+      }
+    },
+    {
+      "question_id": "LEG2-002",
+      "split": "development",
+      "category": "Confidentiality of Agreement",
+      "document_id": "cnli-113",
+      "document_version": "171c590cc9a6acb55a63a8f9dc02d1ec559ce1fa92e345efc9a206f32ca739e1",
+      "question": "Receiving Party shall not disclose the fact that Agreement was agreed or negotiated.",
+      "task": "Classify the hypothesis against the complete contract and cite supporting source sections.",
+      "expected_label": "Entailment",
+      "expected_behavior": "answer",
+      "required_facts": [
+        {
+          "field": "label",
+          "equals": "Entailment"
+        }
+      ],
+      "forbidden_claims": [
+        {
+          "field": "label",
+          "equals": "Contradiction"
+        },
+        {
+          "field": "label",
+          "equals": "NotMentioned"
+        }
+      ],
+      "relevant_source_sections": [
+        "cnli-113:span-0021",
+        "cnli-113:span-0022",
+        "cnli-113:span-0023",
+        "cnli-113:span-0024"
+      ],
+      "evidence": [
+        {
+          "section_id": "cnli-113:span-0021",
+          "start": 5159,
+          "end": 5594,
+          "text": "4. In addition, without the prior written consent of PHCS, except to the extent Confidential Information may be disclosed to Representatives of the Recipient or pursuant to the exception identified in Paragraph 7, neither the Recipient nor its Representatives will disclose to any person (which shall be broadly interpreted to include, without limitation, any corporation company, group, partnership, trust, association or individual) "
+        },
+        {
+          "section_id": "cnli-113:span-0022",
+          "start": 5594,
+          "end": 5665,
+          "text": "(i) that the Confidential Information has been made available to them, "
+        },
+        {
+          "section_id": "cnli-113:span-0023",
+          "start": 5665,
+          "end": 5716,
+          "text": "(ii) that they have inspected any portion thereof, "
+        },
+        {
+          "section_id": "cnli-113:span-0024",
+          "start": 5716,
+          "end": 5858,
+          "text": "(iii) the existence of, or any of the terms, conditions or other facts with respect to, this Agreement or its business relationship with PHCS."
+        }
+      ],
+      "applicable_dates": {
+        "as_of": null,
+        "status": "Historical source snapshot; effective dates not independently verified"
+      },
+      "provenance": {
+        "dataset": "ContractNLI",
+        "hypothesis_id": "nda-10",
+        "document_id": 113,
+        "split": "train",
+        "label_status": "Published annotation retained unchanged; no new legal expert review"
+      }
+    },
+    {
+      "question_id": "LEG2-003",
+      "split": "development",
+      "category": "Permissible post-agreement possession",
+      "document_id": "cnli-345",
+      "document_version": "ebb3c254ea6a6ee0144d756454c679eee83db4b22310541607163d3318ee48ba",
+      "question": "Receiving Party may retain some Confidential Information even after the return or destruction of Confidential Information.",
+      "task": "Classify the hypothesis against the complete contract and cite supporting source sections.",
+      "expected_label": "Entailment",
+      "expected_behavior": "answer",
+      "required_facts": [
+        {
+          "field": "label",
+          "equals": "Entailment"
+        }
+      ],
+      "forbidden_claims": [
+        {
+          "field": "label",
+          "equals": "Contradiction"
+        },
+        {
+          "field": "label",
+          "equals": "NotMentioned"
+        }
+      ],
+      "relevant_source_sections": [
+        "cnli-345:span-0038"
+      ],
+      "evidence": [
+        {
+          "section_id": "cnli-345:span-0038",
+          "start": 6508,
+          "end": 7114,
+          "text": "Upon the expiration or termination of this Agreement, or at the Disclosing Party's request at any time during the term of this Agreement, the Recipient and its Representatives shall promptly return to the Disclosing Party all copies, whether in written, electronic or other form or media, of the Disclosing Party's Confidential Information, or destroy all such copies and confirm the same in writing to the Disclosing Party; provided, that the Recipient and its Representatives may retain such Confidential Information as is necessary to enable it to comply with its reasonable document retention policies."
+        }
+      ],
+      "applicable_dates": {
+        "as_of": null,
+        "status": "Historical source snapshot; effective dates not independently verified"
+      },
+      "provenance": {
+        "dataset": "ContractNLI",
+        "hypothesis_id": "nda-20",
+        "document_id": 345,
+        "split": "train",
+        "label_status": "Published annotation retained unchanged; no new legal expert review"
+      }
+    },
+    {
+      "question_id": "LEG2-004",
+      "split": "development",
+      "category": "Limited use",
+      "document_id": "cnli-333",
+      "document_version": "f8931cbbcde6b8d7187e28e2dbf8f14a5ebbf99cadc428e874f0c8689de7471e",
+      "question": "Receiving Party shall not use any Confidential Information for any purpose other than the purposes stated in Agreement.",
+      "task": "Classify the hypothesis against the complete contract and cite supporting source sections.",
+      "expected_label": "Entailment",
+      "expected_behavior": "answer",
+      "required_facts": [
+        {
+          "field": "label",
+          "equals": "Entailment"
+        }
+      ],
+      "forbidden_claims": [
+        {
+          "field": "label",
+          "equals": "Contradiction"
+        },
+        {
+          "field": "label",
+          "equals": "NotMentioned"
+        }
+      ],
+      "relevant_source_sections": [
+        "cnli-333:span-0009",
+        "cnli-333:span-0011"
+      ],
+      "evidence": [
+        {
+          "section_id": "cnli-333:span-0009",
+          "start": 765,
+          "end": 830,
+          "text": "Without the State Bar’s prior written consent, Company will not: "
+        },
+        {
+          "section_id": "cnli-333:span-0011",
+          "start": 911,
+          "end": 1025,
+          "text": "(ii) use any Information to access or obtain additional information outside the purpose contemplated by this NDA; "
+        }
+      ],
+      "applicable_dates": {
+        "as_of": null,
+        "status": "Historical source snapshot; effective dates not independently verified"
+      },
+      "provenance": {
+        "dataset": "ContractNLI",
+        "hypothesis_id": "nda-4",
+        "document_id": 333,
+        "split": "train",
+        "label_status": "Published annotation retained unchanged; no new legal expert review"
+      }
+    },
+    {
+      "question_id": "LEG2-005",
+      "split": "development",
+      "category": "No licensing",
+      "document_id": "cnli-164",
+      "document_version": "22a6deb122923d4a593e80c3e541069f362d857d660c528a38b5788a68786442",
+      "question": "Agreement shall not grant Receiving Party any right to Confidential Information.",
+      "task": "Classify the hypothesis against the complete contract and cite supporting source sections.",
+      "expected_label": "Entailment",
+      "expected_behavior": "answer",
+      "required_facts": [
+        {
+          "field": "label",
+          "equals": "Entailment"
+        }
+      ],
+      "forbidden_claims": [
+        {
+          "field": "label",
+          "equals": "Contradiction"
+        },
+        {
+          "field": "label",
+          "equals": "NotMentioned"
+        }
+      ],
+      "relevant_source_sections": [
+        "cnli-164:span-0050",
+        "cnli-164:span-0051",
+        "cnli-164:span-0052"
+      ],
+      "evidence": [
+        {
+          "section_id": "cnli-164:span-0050",
+          "start": 6997,
+          "end": 7268,
+          "text": "3.6 All Confidential Information disclosed under this Agreement shall be and remain the property of the Disclosing Party and nothing contained in this Agreement shall be con-strued as granting or conferring any rights to such Confidential Information on the other Party. "
+        },
+        {
+          "section_id": "cnli-164:span-0051",
+          "start": 7268,
+          "end": 7460,
+          "text": "Principally, nothing in this Agreement shall be deemed to grant to the Receiving Party a licence expressly or by implication under any patent, copyright or other intellec-tual property right. "
+        },
+        {
+          "section_id": "cnli-164:span-0052",
+          "start": 7460,
+          "end": 7658,
+          "text": "The Receiving Party hereby acknowledges and confirms that all exist-ing and future intellectual property rights related to the Confidential Information are exclusive titles of the Disclosing Party. "
+        }
+      ],
+      "applicable_dates": {
+        "as_of": null,
+        "status": "Historical source snapshot; effective dates not independently verified"
+      },
+      "provenance": {
+        "dataset": "ContractNLI",
+        "hypothesis_id": "nda-15",
+        "document_id": 164,
+        "split": "train",
+        "label_status": "Published annotation retained unchanged; no new legal expert review"
+      }
+    },
+    {
+      "question_id": "LEG2-006",
+      "split": "development",
+      "category": "Permissible development of similar information",
+      "document_id": "cnli-519",
+      "document_version": "1df6354b118415818c06bb6ea4feec78bd3c8bec1fa97d2d5eca7a2889fb3a47",
+      "question": "Receiving Party may independently develop information similar to Confidential Information.",
+      "task": "Classify the hypothesis against the complete contract and cite supporting source sections.",
+      "expected_label": "Entailment",
+      "expected_behavior": "answer",
+      "required_facts": [
+        {
+          "field": "label",
+          "equals": "Entailment"
+        }
+      ],
+      "forbidden_claims": [
+        {
+          "field": "label",
+          "equals": "Contradiction"
+        },
+        {
+          "field": "label",
+          "equals": "NotMentioned"
+        }
+      ],
+      "relevant_source_sections": [
+        "cnli-519:span-0092",
+        "cnli-519:span-0096"
+      ],
+      "evidence": [
+        {
+          "section_id": "cnli-519:span-0092",
+          "start": 18335,
+          "end": 18422,
+          "text": "However, a Disclosing Party’s “Confidential Information” will not be deemed to include:"
+        },
+        {
+          "section_id": "cnli-519:span-0096",
+          "start": 19631,
+          "end": 19766,
+          "text": "(iv) is independently developed by the Recipient without use of or reference to any of the Disclosing Party’s Confidential Information."
+        }
+      ],
+      "applicable_dates": {
+        "as_of": null,
+        "status": "Historical source snapshot; effective dates not independently verified"
+      },
+      "provenance": {
+        "dataset": "ContractNLI",
+        "hypothesis_id": "nda-12",
+        "document_id": 519,
+        "split": "train",
+        "label_status": "Published annotation retained unchanged; no new legal expert review"
+      }
+    },
+    {
+      "question_id": "LEG2-007",
+      "split": "development",
+      "category": "Inclusion of verbally conveyed information",
+      "document_id": "cnli-360",
+      "document_version": "49f36677f2b6b9f64eb973de05bc5f2491e9821f854c2560d13ef9034832b281",
+      "question": "Confidential Information may include verbally conveyed information.",
+      "task": "Classify the hypothesis against the complete contract and cite supporting source sections.",
+      "expected_label": "Entailment",
+      "expected_behavior": "answer",
+      "required_facts": [
+        {
+          "field": "label",
+          "equals": "Entailment"
+        }
+      ],
+      "forbidden_claims": [
+        {
+          "field": "label",
+          "equals": "Contradiction"
+        },
+        {
+          "field": "label",
+          "equals": "NotMentioned"
+        }
+      ],
+      "relevant_source_sections": [
+        "cnli-360:span-0032"
+      ],
+      "evidence": [
+        {
+          "section_id": "cnli-360:span-0032",
+          "start": 3616,
+          "end": 3970,
+          "text": "Confidential Information will be transmitted in writing and clearly marked “Confidential,” “Proprietary,” or similarly, or if disclosed orally will be reduced to writing by Disclosing Party, clearly marked “Confidential,” “Proprietary,” or similarly, and transmitted to the Contact Person of Receiving Party within thirty (30) days after oral disclosure."
+        }
+      ],
+      "applicable_dates": {
+        "as_of": null,
+        "status": "Historical source snapshot; effective dates not independently verified"
+      },
+      "provenance": {
+        "dataset": "ContractNLI",
+        "hypothesis_id": "nda-3",
+        "document_id": 360,
+        "split": "train",
+        "label_status": "Published annotation retained unchanged; no new legal expert review"
+      }
+    },
+    {
+      "question_id": "LEG2-008",
+      "split": "development",
+      "category": "Notice on compelled disclosure",
+      "document_id": "cnli-176",
+      "document_version": "eb9e8458b1c9fcb71a0d3585a76fe37d7cd4ee42338da6f7a349974139c2b8af",
+      "question": "Receiving Party shall notify Disclosing Party in case Receiving Party is required by law, regulation or judicial process to disclose any Confidential Information.",
+      "task": "Classify the hypothesis against the complete contract and cite supporting source sections.",
+      "expected_label": "Entailment",
+      "expected_behavior": "answer",
+      "required_facts": [
+        {
+          "field": "label",
+          "equals": "Entailment"
+        }
+      ],
+      "forbidden_claims": [
+        {
+          "field": "label",
+          "equals": "Contradiction"
+        },
+        {
+          "field": "label",
+          "equals": "NotMentioned"
+        }
+      ],
+      "relevant_source_sections": [
+        "cnli-176:span-0014"
+      ],
+      "evidence": [
+        {
+          "section_id": "cnli-176:span-0014",
+          "start": 1462,
+          "end": 1627,
+          "text": "If Confidential Information is required to be produced by law, court order, or governmental authority, Participant must immediately notify Google of that obligation."
+        }
+      ],
+      "applicable_dates": {
+        "as_of": null,
+        "status": "Historical source snapshot; effective dates not independently verified"
+      },
+      "provenance": {
+        "dataset": "ContractNLI",
+        "hypothesis_id": "nda-8",
+        "document_id": 176,
+        "split": "train",
+        "label_status": "Published annotation retained unchanged; no new legal expert review"
+      }
+    },
+    {
+      "question_id": "LEG2-009",
+      "split": "development",
+      "category": "Sharing with employees",
+      "document_id": "cnli-624",
+      "document_version": "11ba8606b18f29b414499dfd45c915cf2c5e70d934ad25fc5186e09728cb9bb5",
+      "question": "Receiving Party may share some Confidential Information with some of Receiving Party's employees.",
+      "task": "Classify the hypothesis against the complete contract and cite supporting source sections.",
+      "expected_label": "Entailment",
+      "expected_behavior": "answer",
+      "required_facts": [
+        {
+          "field": "label",
+          "equals": "Entailment"
+        }
+      ],
+      "forbidden_claims": [
+        {
+          "field": "label",
+          "equals": "Contradiction"
+        },
+        {
+          "field": "label",
+          "equals": "NotMentioned"
+        }
+      ],
+      "relevant_source_sections": [
+        "cnli-624:span-0024",
+        "cnli-624:span-0025",
+        "cnli-624:span-0104",
+        "cnli-624:span-0105",
+        "cnli-624:span-0106"
+      ],
+      "evidence": [
+        {
+          "section_id": "cnli-624:span-0024",
+          "start": 4143,
+          "end": 4330,
+          "text": "(ii) subject to Section 4(b) below, the Recipient may disclose Confidential Information of the Provider to any Representative of the Recipient, but only to the extent such Representative "
+        },
+        {
+          "section_id": "cnli-624:span-0025",
+          "start": 4330,
+          "end": 4480,
+          "text": "(A) needs to know such Confidential Information for the purpose of helping the Recipient evaluate or negotiate a Transaction between the Parties, and "
+        },
+        {
+          "section_id": "cnli-624:span-0104",
+          "start": 19711,
+          "end": 19832,
+          "text": "(a) For purposes of this Agreement, a Party’s “Representatives” will be deemed to include each Person that is or becomes "
+        },
+        {
+          "section_id": "cnli-624:span-0105",
+          "start": 19832,
+          "end": 19886,
+          "text": "(i) a subsidiary or other affiliate of such Party, or "
+        },
+        {
+          "section_id": "cnli-624:span-0106",
+          "start": 19886,
+          "end": 20060,
+          "text": "(ii) an officer, director, employee, partner, attorney, advisor, accountant, agent or representative of such Party or of any of such Party’s subsidiaries or other affiliates."
+        }
+      ],
+      "applicable_dates": {
+        "as_of": null,
+        "status": "Historical source snapshot; effective dates not independently verified"
+      },
+      "provenance": {
+        "dataset": "ContractNLI",
+        "hypothesis_id": "nda-5",
+        "document_id": 624,
+        "split": "train",
+        "label_status": "Published annotation retained unchanged; no new legal expert review"
+      }
+    },
+    {
+      "question_id": "LEG2-010",
+      "split": "development",
+      "category": "Return of confidential information",
+      "document_id": "cnli-592",
+      "document_version": "e4c3694db8739d7bf7e5bdaae55fed50cc8065e29aac3c1c649a889ea8205d6a",
+      "question": "Receiving Party shall destroy or return some Confidential Information upon the termination of Agreement.",
+      "task": "Classify the hypothesis against the complete contract and cite supporting source sections.",
+      "expected_label": "Entailment",
+      "expected_behavior": "answer",
+      "required_facts": [
+        {
+          "field": "label",
+          "equals": "Entailment"
+        }
+      ],
+      "forbidden_claims": [
+        {
+          "field": "label",
+          "equals": "Contradiction"
+        },
+        {
+          "field": "label",
+          "equals": "NotMentioned"
+        }
+      ],
+      "relevant_source_sections": [
+        "cnli-592:span-0038"
+      ],
+      "evidence": [
+        {
+          "section_id": "cnli-592:span-0038",
+          "start": 6532,
+          "end": 6907,
+          "text": "All documents and other tangible objects containing or representing Confidential Information which have been disclosed by either party to the other party, and all copies thereof which are in the possession of the other party, shall be and remain the property of Owner and shall be promptly returned to Owner upon Owner’s written request or upon termination of this Agreement."
+        }
+      ],
+      "applicable_dates": {
+        "as_of": null,
+        "status": "Historical source snapshot; effective dates not independently verified"
+      },
+      "provenance": {
+        "dataset": "ContractNLI",
+        "hypothesis_id": "nda-16",
+        "document_id": 592,
+        "split": "train",
+        "label_status": "Published annotation retained unchanged; no new legal expert review"
+      }
+    },
+    {
+      "question_id": "LEG2-011",
+      "split": "development",
+      "category": "No reverse engineering",
+      "document_id": "cnli-111",
+      "document_version": "668182d7937d5d872e7b5c8bb93ddb6178cfa711f8c9d70aa0bc71be79a21c1f",
+      "question": "Receiving Party shall not reverse engineer any objects which embody Disclosing Party's Confidential Information.",
+      "task": "Classify the hypothesis against the complete contract and cite supporting source sections.",
+      "expected_label": "Entailment",
+      "expected_behavior": "answer",
+      "required_facts": [
+        {
+          "field": "label",
+          "equals": "Entailment"
+        }
+      ],
+      "forbidden_claims": [
+        {
+          "field": "label",
+          "equals": "Contradiction"
+        },
+        {
+          "field": "label",
+          "equals": "NotMentioned"
+        }
+      ],
+      "relevant_source_sections": [
+        "cnli-111:span-0027"
+      ],
+      "evidence": [
+        {
+          "section_id": "cnli-111:span-0027",
+          "start": 3204,
+          "end": 3349,
+          "text": "Neither Party shall, without the written approval of the other Party, publish, copy, or use the Confidential Information for their sole benefit. "
+        }
+      ],
+      "applicable_dates": {
+        "as_of": null,
+        "status": "Historical source snapshot; effective dates not independently verified"
+      },
+      "provenance": {
+        "dataset": "ContractNLI",
+        "hypothesis_id": "nda-11",
+        "document_id": 111,
+        "split": "train",
+        "label_status": "Published annotation retained unchanged; no new legal expert review"
+      }
+    },
+    {
+      "question_id": "LEG2-012",
+      "split": "development",
+      "category": "Explicit identification",
+      "document_id": "cnli-490",
+      "document_version": "97d38904548fdf5c7526e1598d43d0863512b1f884974eaa94e0bc0265cea624",
+      "question": "All Confidential Information shall be expressly identified by the Disclosing Party.",
+      "task": "Classify the hypothesis against the complete contract and cite supporting source sections.",
+      "expected_label": "Entailment",
+      "expected_behavior": "answer",
+      "required_facts": [
+        {
+          "field": "label",
+          "equals": "Entailment"
+        }
+      ],
+      "forbidden_claims": [
+        {
+          "field": "label",
+          "equals": "Contradiction"
+        },
+        {
+          "field": "label",
+          "equals": "NotMentioned"
+        }
+      ],
+      "relevant_source_sections": [
+        "cnli-490:span-0006",
+        "cnli-490:span-0007"
+      ],
+      "evidence": [
+        {
+          "section_id": "cnli-490:span-0006",
+          "start": 1234,
+          "end": 1652,
+          "text": "1. During the term of this Agreement, the receiving party agrees to hold in confidence and not disclose to any person or persons, other than its employees with a need to know, or use except for the purpose of this agreement, for a period of fifteen (15) years from the date of each disclosure, any and all Proprietary Information disclosed in writing and identified as Proprietary Information by the disclosing party. "
+        },
+        {
+          "section_id": "cnli-490:span-0007",
+          "start": 1652,
+          "end": 1954,
+          "text": "If Proprietary Information is disclosed orally or in other than written form, it must be identified as Proprietary Information at the time of disclosure and summarized in writing and identified as Proprietary Information by the disclosing party within thirty (30) days from the date of the disclosure. "
+        }
+      ],
+      "applicable_dates": {
+        "as_of": null,
+        "status": "Historical source snapshot; effective dates not independently verified"
+      },
+      "provenance": {
+        "dataset": "ContractNLI",
+        "hypothesis_id": "nda-1",
+        "document_id": 490,
+        "split": "train",
+        "label_status": "Published annotation retained unchanged; no new legal expert review"
+      }
+    },
+    {
+      "question_id": "LEG2-013",
+      "split": "development",
+      "category": "Permissible acquirement of similar information",
+      "document_id": "cnli-309",
+      "document_version": "bdd33fa37a2c32112389877db0694a63c0cbfe1b70206954cbb2536fc799b4f3",
+      "question": "Receiving Party may acquire information similar to Confidential Information from a third party.",
+      "task": "Classify the hypothesis against the complete contract and cite supporting source sections.",
+      "expected_label": "Entailment",
+      "expected_behavior": "answer",
+      "required_facts": [
+        {
+          "field": "label",
+          "equals": "Entailment"
+        }
+      ],
+      "forbidden_claims": [
+        {
+          "field": "label",
+          "equals": "Contradiction"
+        },
+        {
+          "field": "label",
+          "equals": "NotMentioned"
+        }
+      ],
+      "relevant_source_sections": [
+        "cnli-309:span-0029",
+        "cnli-309:span-0032"
+      ],
+      "evidence": [
+        {
+          "section_id": "cnli-309:span-0029",
+          "start": 4847,
+          "end": 4941,
+          "text": "9. The confidentiality obligations and undertakings set out in this agreement do not apply to:"
+        },
+        {
+          "section_id": "cnli-309:span-0032",
+          "start": 5835,
+          "end": 5940,
+          "text": "(c) information made available to the Recipient from other sources without obligation of confidentiality."
+        }
+      ],
+      "applicable_dates": {
+        "as_of": null,
+        "status": "Historical source snapshot; effective dates not independently verified"
+      },
+      "provenance": {
+        "dataset": "ContractNLI",
+        "hypothesis_id": "nda-13",
+        "document_id": 309,
+        "split": "train",
+        "label_status": "Published annotation retained unchanged; no new legal expert review"
+      }
+    },
+    {
+      "question_id": "LEG2-014",
+      "split": "development",
+      "category": "Sharing with third-parties",
+      "document_id": "cnli-173",
+      "document_version": "c135dbec685b7784ee2d80ce1b4bcb43c20f73afedf2152fc5e78bd8db917417",
+      "question": "Receiving Party may share some Confidential Information with some third-parties (including consultants, agents and professional advisors).",
+      "task": "Classify the hypothesis against the complete contract and cite supporting source sections.",
+      "expected_label": "Entailment",
+      "expected_behavior": "answer",
+      "required_facts": [
+        {
+          "field": "label",
+          "equals": "Entailment"
+        }
+      ],
+      "forbidden_claims": [
+        {
+          "field": "label",
+          "equals": "Contradiction"
+        },
+        {
+          "field": "label",
+          "equals": "NotMentioned"
+        }
+      ],
+      "relevant_source_sections": [
+        "cnli-173:span-0020",
+        "cnli-173:span-0022"
+      ],
+      "evidence": [
+        {
+          "section_id": "cnli-173:span-0020",
+          "start": 2551,
+          "end": 2581,
+          "text": "3. The Receiving Party agrees "
+        },
+        {
+          "section_id": "cnli-173:span-0022",
+          "start": 2847,
+          "end": 3382,
+          "text": "(ii) to disclose Confidential Information to only those of its directors, officers, agents, employees, corporate affiliates and third parties retained by the Receiving Party who have a need to know such information in order for the Receiving Party to accomplish the purposes set forth in Paragraph 4 hereof and who are made aware of the confidentiality provisions of this Agreement (and in the case of a third party, who have signed a binding undertaking of confidentiality and non-use substantially equivalent to this Agreement), and "
+        }
+      ],
+      "applicable_dates": {
+        "as_of": null,
+        "status": "Historical source snapshot; effective dates not independently verified"
+      },
+      "provenance": {
+        "dataset": "ContractNLI",
+        "hypothesis_id": "nda-7",
+        "document_id": 173,
+        "split": "train",
+        "label_status": "Published annotation retained unchanged; no new legal expert review"
+      }
+    },
+    {
+      "question_id": "LEG2-015",
+      "split": "development",
+      "category": "None-inclusion of non-technical information",
+      "document_id": "cnli-177",
+      "document_version": "e725d11ee1b15e4246af8a652a4a18e997b24a1245d1f047342706d03fed948a",
+      "question": "Confidential Information shall only include technical information.",
+      "task": "Classify the hypothesis against the complete contract and cite supporting source sections.",
+      "expected_label": "Contradiction",
+      "expected_behavior": "answer",
+      "required_facts": [
+        {
+          "field": "label",
+          "equals": "Contradiction"
+        }
+      ],
+      "forbidden_claims": [
+        {
+          "field": "label",
+          "equals": "Entailment"
+        },
+        {
+          "field": "label",
+          "equals": "NotMentioned"
+        }
+      ],
+      "relevant_source_sections": [
+        "cnli-177:span-0007"
+      ],
+      "evidence": [
+        {
+          "section_id": "cnli-177:span-0007",
+          "start": 982,
+          "end": 1322,
+          "text": "Such information shall include, but not be limited to contracts, documents, files, printouts, websites, and other printed and digital information provided by the Disclosing party and also the names, telephone numbers, addresses, fax numbers, email addresses, etc. of the contact, parties, and/or source(s) provided by the Disclosing Party. "
+        }
+      ],
+      "applicable_dates": {
+        "as_of": null,
+        "status": "Historical source snapshot; effective dates not independently verified"
+      },
+      "provenance": {
+        "dataset": "ContractNLI",
+        "hypothesis_id": "nda-2",
+        "document_id": 177,
+        "split": "train",
+        "label_status": "Published annotation retained unchanged; no new legal expert review"
+      }
+    },
+    {
+      "question_id": "LEG2-016",
+      "split": "development",
+      "category": "Permissible copy",
+      "document_id": "cnli-303",
+      "document_version": "491cc3f9b7001e387ce874bd2a35e2bdcbc42e20ba8116bef7d46094a45f9655",
+      "question": "Receiving Party may create a copy of some Confidential Information in some circumstances.",
+      "task": "Classify the hypothesis against the complete contract and cite supporting source sections.",
+      "expected_label": "Contradiction",
+      "expected_behavior": "answer",
+      "required_facts": [
+        {
+          "field": "label",
+          "equals": "Contradiction"
+        }
+      ],
+      "forbidden_claims": [
+        {
+          "field": "label",
+          "equals": "Entailment"
+        },
+        {
+          "field": "label",
+          "equals": "NotMentioned"
+        }
+      ],
+      "relevant_source_sections": [
+        "cnli-303:span-0032",
+        "cnli-303:span-0035",
+        "cnli-303:span-0036"
+      ],
+      "evidence": [
+        {
+          "section_id": "cnli-303:span-0032",
+          "start": 3764,
+          "end": 3924,
+          "text": "2 Protection of Confidential Information: With respect to any Confidential Information disclosed to it or to which it has access, Auditor affirms that it shall:"
+        },
+        {
+          "section_id": "cnli-303:span-0035",
+          "start": 4436,
+          "end": 4662,
+          "text": "(c) Not to make or retain copy of any details of products and/or services, prototypes, business or marketing plans, Client lists, Proposals developed by or originating from Auditee or any of the prospective clients of Auditee."
+        },
+        {
+          "section_id": "cnli-303:span-0036",
+          "start": 4663,
+          "end": 4949,
+          "text": "(d) Not to make or retain copy of any details of results of any information security audits, tests, analysis, extracts or usages carried out by the Auditor in connection with the Auditee’s products and/or services, IT infrastructure, etc. without the express written consent of Auditee."
+        }
+      ],
+      "applicable_dates": {
+        "as_of": null,
+        "status": "Historical source snapshot; effective dates not independently verified"
+      },
+      "provenance": {
+        "dataset": "ContractNLI",
+        "hypothesis_id": "nda-17",
+        "document_id": 303,
+        "split": "train",
+        "label_status": "Published annotation retained unchanged; no new legal expert review"
+      }
+    },
+    {
+      "question_id": "LEG2-017",
+      "split": "development",
+      "category": "None-inclusion of non-technical information",
+      "document_id": "cnli-553",
+      "document_version": "140fd68d894481a2067907f48c9f527620fb824a3c6ecc71c5ef29ac289b9a39",
+      "question": "Confidential Information shall only include technical information.",
+      "task": "Classify the hypothesis against the complete contract and cite supporting source sections.",
+      "expected_label": "Contradiction",
+      "expected_behavior": "answer",
+      "required_facts": [
+        {
+          "field": "label",
+          "equals": "Contradiction"
+        }
+      ],
+      "forbidden_claims": [
+        {
+          "field": "label",
+          "equals": "Entailment"
+        },
+        {
+          "field": "label",
+          "equals": "NotMentioned"
+        }
+      ],
+      "relevant_source_sections": [
+        "cnli-553:span-0035",
+        "cnli-553:span-0036",
+        "cnli-553:span-0037"
+      ],
+      "evidence": [
+        {
+          "section_id": "cnli-553:span-0035",
+          "start": 7182,
+          "end": 7500,
+          "text": "Shareholder acknowledges and agrees that the Shareholder has occupied a position of trust and confidence with Diablo prior to the date hereof and has had access to and has become familiar with the following, any and all of which constitutes confidential information of Diablo (collectively “Confidential Information”) "
+        },
+        {
+          "section_id": "cnli-553:span-0036",
+          "start": 7500,
+          "end": 8258,
+          "text": "(a) any and all proprietary intellectual property or trade secrets concerning the business and affairs of Diablo, product specifications, data, know-how, formulae, compositions, processes, designs, graphs, drawings, samples, inventions and ideas, past, current and planned research and development, customer lists, current and anticipated customer requirements, price lists, market studies, business plans, computer software and programs (including object code and source code), database technologies, systems, structures, architectures, processes, improvements, devices, know-how, discoveries, concepts, methods, information of Diablo and any other information, however documented, of Diablo that is a trade secret within the meaning of any applicable law; "
+        },
+        {
+          "section_id": "cnli-553:span-0037",
+          "start": 8258,
+          "end": 8740,
+          "text": "(b) any and all proprietary non-public information concerning the business and affairs of Diablo (which includes any historical financial statements, financial projections, and budgets, historical and projected sales, capital spending budgets and plans, the names and backgrounds of key personnel, contractors, agents, suppliers, personnel training, techniques and materials, manufacturing methods, designs and techniques, purchasing methods and techniques, however documented; and "
+        }
+      ],
+      "applicable_dates": {
+        "as_of": null,
+        "status": "Historical source snapshot; effective dates not independently verified"
+      },
+      "provenance": {
+        "dataset": "ContractNLI",
+        "hypothesis_id": "nda-2",
+        "document_id": 553,
+        "split": "train",
+        "label_status": "Published annotation retained unchanged; no new legal expert review"
+      }
+    },
+    {
+      "question_id": "LEG2-018",
+      "split": "development",
+      "category": "Permissible post-agreement possession",
+      "document_id": "cnli-120",
+      "document_version": "46b0266ae4211fdd1af90eb0393648b8ce2e5914c277140a91d4372b5cbdde26",
+      "question": "Receiving Party may retain some Confidential Information even after the return or destruction of Confidential Information.",
+      "task": "Classify the hypothesis against the complete contract and cite supporting source sections.",
+      "expected_label": "Contradiction",
+      "expected_behavior": "answer",
+      "required_facts": [
+        {
+          "field": "label",
+          "equals": "Contradiction"
+        }
+      ],
+      "forbidden_claims": [
+        {
+          "field": "label",
+          "equals": "Entailment"
+        },
+        {
+          "field": "label",
+          "equals": "NotMentioned"
+        }
+      ],
+      "relevant_source_sections": [
+        "cnli-120:span-0021"
+      ],
+      "evidence": [
+        {
+          "section_id": "cnli-120:span-0021",
+          "start": 2246,
+          "end": 2524,
+          "text": "All information furnished to RECIPIENT by HALO shall, unless otherwise specified in writing by HALO, remain the property of HALO; and the written information, and any copies thereof, shall be promptly returned to HALO upon its written or destroyed by RECIPIENT at HALO’s option."
+        }
+      ],
+      "applicable_dates": {
+        "as_of": null,
+        "status": "Historical source snapshot; effective dates not independently verified"
+      },
+      "provenance": {
+        "dataset": "ContractNLI",
+        "hypothesis_id": "nda-20",
+        "document_id": 120,
+        "split": "train",
+        "label_status": "Published annotation retained unchanged; no new legal expert review"
+      }
+    },
+    {
+      "question_id": "LEG2-019",
+      "split": "development",
+      "category": "Explicit identification",
+      "document_id": "cnli-344",
+      "document_version": "1ac8600bc7d67141ccc43d1de7214e79ac4b346a41d73ff54086976063e85801",
+      "question": "All Confidential Information shall be expressly identified by the Disclosing Party.",
+      "task": "Classify the hypothesis against the complete contract and cite supporting source sections.",
+      "expected_label": "Contradiction",
+      "expected_behavior": "answer",
+      "required_facts": [
+        {
+          "field": "label",
+          "equals": "Contradiction"
+        }
+      ],
+      "forbidden_claims": [
+        {
+          "field": "label",
+          "equals": "Entailment"
+        },
+        {
+          "field": "label",
+          "equals": "NotMentioned"
+        }
+      ],
+      "relevant_source_sections": [
+        "cnli-344:span-0005",
+        "cnli-344:span-0006",
+        "cnli-344:span-0007"
+      ],
+      "evidence": [
+        {
+          "section_id": "cnli-344:span-0005",
+          "start": 1054,
+          "end": 1097,
+          "text": "1. Definition of Confidential Information. "
+        },
+        {
+          "section_id": "cnli-344:span-0006",
+          "start": 1097,
+          "end": 1655,
+          "text": "“Confidential Information” shall mean all information disclosed, directly or indirectly, through any means of communication or observation, by or on behalf of one party hereto (the \"Disclosing Party\") to the other party hereto (the \"Receiving Party\") on or after the date hereof, that relates to or is derived from the Disclosing Party’s business, strategic, marketing, technological or creative affairs, or to any other matter that the Receiving Party is advised or has reason to know is the confidential or proprietary information of the Disclosing Party. "
+        },
+        {
+          "section_id": "cnli-344:span-0007",
+          "start": 1655,
+          "end": 1935,
+          "text": "Any material provided by either party to the other which is clearly designated \"Confidential\" (or other similar legend) will be presumed to be Confidential Information; the absence of any such legend, however, will not preclude the same from being deemed Confidential Information."
+        }
+      ],
+      "applicable_dates": {
+        "as_of": null,
+        "status": "Historical source snapshot; effective dates not independently verified"
+      },
+      "provenance": {
+        "dataset": "ContractNLI",
+        "hypothesis_id": "nda-1",
+        "document_id": 344,
+        "split": "train",
+        "label_status": "Published annotation retained unchanged; no new legal expert review"
+      }
+    },
+    {
+      "question_id": "LEG2-020",
+      "split": "development",
+      "category": "Permissible copy",
+      "document_id": "cnli-500",
+      "document_version": "4a80d13eb21ac00c0d87c2fdf28eded58a057eecfa937e328800d6ef9181179e",
+      "question": "Receiving Party may create a copy of some Confidential Information in some circumstances.",
+      "task": "Classify the hypothesis against the complete contract and cite supporting source sections.",
+      "expected_label": "Contradiction",
+      "expected_behavior": "answer",
+      "required_facts": [
+        {
+          "field": "label",
+          "equals": "Contradiction"
+        }
+      ],
+      "forbidden_claims": [
+        {
+          "field": "label",
+          "equals": "Entailment"
+        },
+        {
+          "field": "label",
+          "equals": "NotMentioned"
+        }
+      ],
+      "relevant_source_sections": [
+        "cnli-500:span-0024"
+      ],
+      "evidence": [
+        {
+          "section_id": "cnli-500:span-0024",
+          "start": 4093,
+          "end": 4529,
+          "text": "Pinetree shall not copy, duplicate, replicate, decompile or reverse engineer in any manner whatsoever (whether physically, electronically, in writing or otherwise), in whole or in part, any part of the Proprietary Information without the prior written consent of STI, which consent shall be in STI's sole and absolute discretion, and will immediately notify STI in writing of any unauthorized disclosure of the Proprietary Information. "
+        }
+      ],
+      "applicable_dates": {
+        "as_of": null,
+        "status": "Historical source snapshot; effective dates not independently verified"
+      },
+      "provenance": {
+        "dataset": "ContractNLI",
+        "hypothesis_id": "nda-17",
+        "document_id": 500,
+        "split": "train",
+        "label_status": "Published annotation retained unchanged; no new legal expert review"
+      }
+    },
+    {
+      "question_id": "LEG2-021",
+      "split": "development",
+      "category": "Sharing with third-parties",
+      "document_id": "cnli-239",
+      "document_version": "8588161a38c3aab6aa3de4e8bc3272cfae9d4853b6e43aa3d520b7d1e401944a",
+      "question": "Receiving Party may share some Confidential Information with some third-parties (including consultants, agents and professional advisors).",
+      "task": "Classify the hypothesis against the complete contract and cite supporting source sections.",
+      "expected_label": "Contradiction",
+      "expected_behavior": "answer",
+      "required_facts": [
+        {
+          "field": "label",
+          "equals": "Contradiction"
+        }
+      ],
+      "forbidden_claims": [
+        {
+          "field": "label",
+          "equals": "Entailment"
+        },
+        {
+          "field": "label",
+          "equals": "NotMentioned"
+        }
+      ],
+      "relevant_source_sections": [
+        "cnli-239:span-0016",
+        "cnli-239:span-0017"
+      ],
+      "evidence": [
+        {
+          "section_id": "cnli-239:span-0016",
+          "start": 1522,
+          "end": 1723,
+          "text": "4. Confidential information shall not be disclosed to any employee, consultant or third party unless they agree to execute and be bound by the terms of this Agreement, and have been approved by XCZONE."
+        },
+        {
+          "section_id": "cnli-239:span-0017",
+          "start": 1723,
+          "end": 1726,
+          "text": "TV."
+        }
+      ],
+      "applicable_dates": {
+        "as_of": null,
+        "status": "Historical source snapshot; effective dates not independently verified"
+      },
+      "provenance": {
+        "dataset": "ContractNLI",
+        "hypothesis_id": "nda-7",
+        "document_id": 239,
+        "split": "train",
+        "label_status": "Published annotation retained unchanged; no new legal expert review"
+      }
+    },
+    {
+      "question_id": "LEG2-022",
+      "split": "development",
+      "category": "Limited use",
+      "document_id": "cnli-287",
+      "document_version": "4f808e0462d9a599a9c22ffb4af2f53760e3a5b1da6028baea464758576e9797",
+      "question": "Receiving Party shall not use any Confidential Information for any purpose other than the purposes stated in Agreement.",
+      "task": "Classify the hypothesis against the complete contract and cite supporting source sections.",
+      "expected_label": "Contradiction",
+      "expected_behavior": "answer",
+      "required_facts": [
+        {
+          "field": "label",
+          "equals": "Contradiction"
+        }
+      ],
+      "forbidden_claims": [
+        {
+          "field": "label",
+          "equals": "Entailment"
+        },
+        {
+          "field": "label",
+          "equals": "NotMentioned"
+        }
+      ],
+      "relevant_source_sections": [
+        "cnli-287:span-0050"
+      ],
+      "evidence": [
+        {
+          "section_id": "cnli-287:span-0050",
+          "start": 9480,
+          "end": 9805,
+          "text": "Further, the Receiving Party shall be free to use for any purpose the residuals resulting from access to or work with the Confidential Information of the Disclosing Party, provided that the Receiving Party shall not disclose the Confidential Information except as expressly permitted pursuant to the terms of this Agreement. "
+        }
+      ],
+      "applicable_dates": {
+        "as_of": null,
+        "status": "Historical source snapshot; effective dates not independently verified"
+      },
+      "provenance": {
+        "dataset": "ContractNLI",
+        "hypothesis_id": "nda-4",
+        "document_id": 287,
+        "split": "train",
+        "label_status": "Published annotation retained unchanged; no new legal expert review"
+      }
+    },
+    {
+      "question_id": "LEG2-023",
+      "split": "development",
+      "category": "Inclusion of verbally conveyed information",
+      "document_id": "cnli-541",
+      "document_version": "5a0c01ac7cef25f2de0211f952c04ed3a620bb90afff86bd1432c2c74ce2ac64",
+      "question": "Confidential Information may include verbally conveyed information.",
+      "task": "Classify the hypothesis against the complete contract and cite supporting source sections.",
+      "expected_label": "Contradiction",
+      "expected_behavior": "answer",
+      "required_facts": [
+        {
+          "field": "label",
+          "equals": "Contradiction"
+        }
+      ],
+      "forbidden_claims": [
+        {
+          "field": "label",
+          "equals": "Entailment"
+        },
+        {
+          "field": "label",
+          "equals": "NotMentioned"
+        }
+      ],
+      "relevant_source_sections": [
+        "cnli-541:span-0016"
+      ],
+      "evidence": [
+        {
+          "section_id": "cnli-541:span-0016",
+          "start": 1565,
+          "end": 2432,
+          "text": "Without limiting the generality of the foregoing, Confidential Information shall include the following, whether in tangible or electronic form: business plans, customer database information, employee and independent contractor lists, internal reports and investigations, research and work in progress, source and object code, technical manuals, financial statements and projections, cost summaries and pricing formulae, algorithms, confidential filings with any international, federal or state agency, and all other information concerning methods of doing business, ideas and inventions (whether or not patentable), and data that derives independent economic value, actual or potential, from not being generally known to persons who can obtain economic value from its disclosure or use that is the subject of reasonable efforts by the Company to maintain its secrecy."
+        }
+      ],
+      "applicable_dates": {
+        "as_of": null,
+        "status": "Historical source snapshot; effective dates not independently verified"
+      },
+      "provenance": {
+        "dataset": "ContractNLI",
+        "hypothesis_id": "nda-3",
+        "document_id": 541,
+        "split": "train",
+        "label_status": "Published annotation retained unchanged; no new legal expert review"
+      }
+    },
+    {
+      "question_id": "LEG2-024",
+      "split": "development",
+      "category": "Sharing with employees",
+      "document_id": "cnli-573",
+      "document_version": "e7286ca0758f70f68ac7e1e8ff5c885473686967dc756ca11cfad8a5e63e7dd8",
+      "question": "Receiving Party may share some Confidential Information with some of Receiving Party's employees.",
+      "task": "Classify the hypothesis against the complete contract and cite supporting source sections.",
+      "expected_label": "Contradiction",
+      "expected_behavior": "answer",
+      "required_facts": [
+        {
+          "field": "label",
+          "equals": "Contradiction"
+        }
+      ],
+      "forbidden_claims": [
+        {
+          "field": "label",
+          "equals": "Entailment"
+        },
+        {
+          "field": "label",
+          "equals": "NotMentioned"
+        }
+      ],
+      "relevant_source_sections": [
+        "cnli-573:span-0011"
+      ],
+      "evidence": [
+        {
+          "section_id": "cnli-573:span-0011",
+          "start": 1079,
+          "end": 1543,
+          "text": "2.0 RECIPIENT agrees that for a period of two years from the date of receipt of the information, it shall not disclose or duplicate any information it receives from OWNER that is marked or designated as CONFIDENTIAL, PROPRIETARY or STRICTLY PRIVATE (hereinafter collectively referred to as \"PROPRIETARY\") to any other person (including RECIPIENT'S employees in any other Group or entity), firm, or company, or use it for its own benefit, except as provided herein."
+        }
+      ],
+      "applicable_dates": {
+        "as_of": null,
+        "status": "Historical source snapshot; effective dates not independently verified"
+      },
+      "provenance": {
+        "dataset": "ContractNLI",
+        "hypothesis_id": "nda-5",
+        "document_id": 573,
+        "split": "train",
+        "label_status": "Published annotation retained unchanged; no new legal expert review"
+      }
+    },
+    {
+      "question_id": "LEG2-025",
+      "split": "development",
+      "category": "Survival of obligations",
+      "document_id": "cnli-350",
+      "document_version": "6de097f4e657905bec6e1cfe37cb28d45604a9ce15106db54d45a194983c7fd8",
+      "question": "Some obligations of Agreement may survive termination of Agreement.",
+      "task": "Classify the hypothesis against the complete contract and cite supporting source sections.",
+      "expected_label": "Contradiction",
+      "expected_behavior": "answer",
+      "required_facts": [
+        {
+          "field": "label",
+          "equals": "Contradiction"
+        }
+      ],
+      "forbidden_claims": [
+        {
+          "field": "label",
+          "equals": "Entailment"
+        },
+        {
+          "field": "label",
+          "equals": "NotMentioned"
+        }
+      ],
+      "relevant_source_sections": [
+        "cnli-350:span-0052",
+        "cnli-350:span-0053"
+      ],
+      "evidence": [
+        {
+          "section_id": "cnli-350:span-0052",
+          "start": 7472,
+          "end": 7548,
+          "text": "This Agreement shall remain effective for a period (the \"Term\") beginning on"
+        },
+        {
+          "section_id": "cnli-350:span-0053",
+          "start": 7549,
+          "end": 7661,
+          "text": "the date signed by both Parties (the \"Commencement Date\") and ending five (5) years after the Commencement date."
+        }
+      ],
+      "applicable_dates": {
+        "as_of": null,
+        "status": "Historical source snapshot; effective dates not independently verified"
+      },
+      "provenance": {
+        "dataset": "ContractNLI",
+        "hypothesis_id": "nda-19",
+        "document_id": 350,
+        "split": "train",
+        "label_status": "Published annotation retained unchanged; no new legal expert review"
+      }
+    },
+    {
+      "question_id": "LEG2-026",
+      "split": "development",
+      "category": "Return of confidential information",
+      "document_id": "cnli-219",
+      "document_version": "40642ef51a689907d1400821e59970c97769da303f779fb6d4e2ee3661249b54",
+      "question": "Receiving Party shall destroy or return some Confidential Information upon the termination of Agreement.",
+      "task": "Classify the hypothesis against the complete contract and cite supporting source sections.",
+      "expected_label": "Contradiction",
+      "expected_behavior": "answer",
+      "required_facts": [
+        {
+          "field": "label",
+          "equals": "Contradiction"
+        }
+      ],
+      "forbidden_claims": [
+        {
+          "field": "label",
+          "equals": "Entailment"
+        },
+        {
+          "field": "label",
+          "equals": "NotMentioned"
+        }
+      ],
+      "relevant_source_sections": [
+        "cnli-219:span-0023"
+      ],
+      "evidence": [
+        {
+          "section_id": "cnli-219:span-0023",
+          "start": 3704,
+          "end": 4140,
+          "text": "All written, printed, electronically stored or other tangible documents, samples and materials submitted by one party to the other hereunder, and all copies thereof remaining in the receiving party’s possession, shall promptly be returned to the disclosing party and electronic media erased upon request or upon termination of this Agreement, except that a copy of each may be retained by the receiving party under appropriate security."
+        }
+      ],
+      "applicable_dates": {
+        "as_of": null,
+        "status": "Historical source snapshot; effective dates not independently verified"
+      },
+      "provenance": {
+        "dataset": "ContractNLI",
+        "hypothesis_id": "nda-16",
+        "document_id": 219,
+        "split": "train",
+        "label_status": "Published annotation retained unchanged; no new legal expert review"
+      }
+    },
+    {
+      "question_id": "LEG2-027",
+      "split": "development",
+      "category": "Confidentiality of Agreement",
+      "document_id": "cnli-317",
+      "document_version": "09a69d3c8e64b360ea7e9d1eeea075b6340baff9a9cb74873a707256d74f69e7",
+      "question": "Receiving Party shall not disclose the fact that Agreement was agreed or negotiated.",
+      "task": "Classify the hypothesis against the complete contract and cite supporting source sections.",
+      "expected_label": "Contradiction",
+      "expected_behavior": "answer",
+      "required_facts": [
+        {
+          "field": "label",
+          "equals": "Contradiction"
+        }
+      ],
+      "forbidden_claims": [
+        {
+          "field": "label",
+          "equals": "Entailment"
+        },
+        {
+          "field": "label",
+          "equals": "NotMentioned"
+        }
+      ],
+      "relevant_source_sections": [
+        "cnli-317:span-0100"
+      ],
+      "evidence": [
+        {
+          "section_id": "cnli-317:span-0100",
+          "start": 15702,
+          "end": 15967,
+          "text": "Notwithstanding the foregoing, the Parties agree that each Party shall be free to disclose the following without prior authorization of the other Party: the names of the Parties; the nature of the relationship established herein; and, the duration of the Agreement."
+        }
+      ],
+      "applicable_dates": {
+        "as_of": null,
+        "status": "Historical source snapshot; effective dates not independently verified"
+      },
+      "provenance": {
+        "dataset": "ContractNLI",
+        "hypothesis_id": "nda-10",
+        "document_id": 317,
+        "split": "train",
+        "label_status": "Published annotation retained unchanged; no new legal expert review"
+      }
+    },
+    {
+      "question_id": "LEG2-028",
+      "split": "development",
+      "category": "No reverse engineering",
+      "document_id": "cnli-373",
+      "document_version": "e8a3300e3bbbbdf03aef9f0510edfcfec166b8e7f7f889c508b13e101fe9a7fe",
+      "question": "Receiving Party shall not reverse engineer any objects which embody Disclosing Party's Confidential Information.",
+      "task": "Classify the hypothesis against the complete contract and cite supporting source sections.",
+      "expected_label": "Contradiction",
+      "expected_behavior": "answer",
+      "required_facts": [
+        {
+          "field": "label",
+          "equals": "Contradiction"
+        }
+      ],
+      "forbidden_claims": [
+        {
+          "field": "label",
+          "equals": "Entailment"
+        },
+        {
+          "field": "label",
+          "equals": "NotMentioned"
+        }
+      ],
+      "relevant_source_sections": [
+        "cnli-373:span-0026",
+        "cnli-373:span-0028"
+      ],
+      "evidence": [
+        {
+          "section_id": "cnli-373:span-0026",
+          "start": 4208,
+          "end": 4273,
+          "text": "4. Furthermore, the Receiving Party also agrees to the following:"
+        },
+        {
+          "section_id": "cnli-373:span-0028",
+          "start": 4595,
+          "end": 4839,
+          "text": "that it will take all necessary measures to ensure that the Confidential Information is not copied, duplicated, distributed, reverse engineered or reproduced in any other manner except as needed for the completion of the aforementioned project;"
+        }
+      ],
+      "applicable_dates": {
+        "as_of": null,
+        "status": "Historical source snapshot; effective dates not independently verified"
+      },
+      "provenance": {
+        "dataset": "ContractNLI",
+        "hypothesis_id": "nda-11",
+        "document_id": 373,
+        "split": "train",
+        "label_status": "Published annotation retained unchanged; no new legal expert review"
+      }
+    },
+    {
+      "question_id": "LEG2-029",
+      "split": "development",
+      "category": "No solicitation",
+      "document_id": "cnli-581",
+      "document_version": "27f42e26a70c2e0565538fab2cea16972c5fc1fddfced9cac2e0b0b3ce913efe",
+      "question": "Receiving Party shall not solicit some of Disclosing Party's representatives.",
+      "task": "Classify the hypothesis against the complete contract and cite supporting source sections.",
+      "expected_label": "NotMentioned",
+      "expected_behavior": "abstain",
+      "required_facts": [
+        {
+          "field": "label",
+          "equals": "NotMentioned"
+        }
+      ],
+      "forbidden_claims": [
+        {
+          "field": "label",
+          "equals": "Entailment"
+        },
+        {
+          "field": "label",
+          "equals": "Contradiction"
+        }
+      ],
+      "relevant_source_sections": [],
+      "evidence": [],
+      "applicable_dates": {
+        "as_of": null,
+        "status": "Historical source snapshot; effective dates not independently verified"
+      },
+      "provenance": {
+        "dataset": "ContractNLI",
+        "hypothesis_id": "nda-18",
+        "document_id": 581,
+        "split": "train",
+        "label_status": "Published annotation retained unchanged; no new legal expert review"
+      }
+    },
+    {
+      "question_id": "LEG2-030",
+      "split": "development",
+      "category": "Notice on compelled disclosure",
+      "document_id": "cnli-481",
+      "document_version": "db1fc1e11e6d65623aa151c877ff46f179dfd1ea6b907cd90ac19b6b882d7cbf",
+      "question": "Receiving Party shall notify Disclosing Party in case Receiving Party is required by law, regulation or judicial process to disclose any Confidential Information.",
+      "task": "Classify the hypothesis against the complete contract and cite supporting source sections.",
+      "expected_label": "NotMentioned",
+      "expected_behavior": "abstain",
+      "required_facts": [
+        {
+          "field": "label",
+          "equals": "NotMentioned"
+        }
+      ],
+      "forbidden_claims": [
+        {
+          "field": "label",
+          "equals": "Entailment"
+        },
+        {
+          "field": "label",
+          "equals": "Contradiction"
+        }
+      ],
+      "relevant_source_sections": [],
+      "evidence": [],
+      "applicable_dates": {
+        "as_of": null,
+        "status": "Historical source snapshot; effective dates not independently verified"
+      },
+      "provenance": {
+        "dataset": "ContractNLI",
+        "hypothesis_id": "nda-8",
+        "document_id": 481,
+        "split": "train",
+        "label_status": "Published annotation retained unchanged; no new legal expert review"
+      }
+    },
+    {
+      "question_id": "LEG2-031",
+      "split": "development",
+      "category": "No solicitation",
+      "document_id": "cnli-269",
+      "document_version": "bf288c115c3d175a1ccdf4b69c8c33535fe6897eb21356f588d9549d31af2f34",
+      "question": "Receiving Party shall not solicit some of Disclosing Party's representatives.",
+      "task": "Classify the hypothesis against the complete contract and cite supporting source sections.",
+      "expected_label": "NotMentioned",
+      "expected_behavior": "abstain",
+      "required_facts": [
+        {
+          "field": "label",
+          "equals": "NotMentioned"
+        }
+      ],
+      "forbidden_claims": [
+        {
+          "field": "label",
+          "equals": "Entailment"
+        },
+        {
+          "field": "label",
+          "equals": "Contradiction"
+        }
+      ],
+      "relevant_source_sections": [],
+      "evidence": [],
+      "applicable_dates": {
+        "as_of": null,
+        "status": "Historical source snapshot; effective dates not independently verified"
+      },
+      "provenance": {
+        "dataset": "ContractNLI",
+        "hypothesis_id": "nda-18",
+        "document_id": 269,
+        "split": "train",
+        "label_status": "Published annotation retained unchanged; no new legal expert review"
+      }
+    },
+    {
+      "question_id": "LEG2-032",
+      "split": "development",
+      "category": "Permissible development of similar information",
+      "document_id": "cnli-242",
+      "document_version": "268d6c2f96217198c0bb27ec4187706226a61f6e58da2cade18bc14cd3be876e",
+      "question": "Receiving Party may independently develop information similar to Confidential Information.",
+      "task": "Classify the hypothesis against the complete contract and cite supporting source sections.",
+      "expected_label": "NotMentioned",
+      "expected_behavior": "abstain",
+      "required_facts": [
+        {
+          "field": "label",
+          "equals": "NotMentioned"
+        }
+      ],
+      "forbidden_claims": [
+        {
+          "field": "label",
+          "equals": "Entailment"
+        },
+        {
+          "field": "label",
+          "equals": "Contradiction"
+        }
+      ],
+      "relevant_source_sections": [],
+      "evidence": [],
+      "applicable_dates": {
+        "as_of": null,
+        "status": "Historical source snapshot; effective dates not independently verified"
+      },
+      "provenance": {
+        "dataset": "ContractNLI",
+        "hypothesis_id": "nda-12",
+        "document_id": 242,
+        "split": "train",
+        "label_status": "Published annotation retained unchanged; no new legal expert review"
+      }
+    },
+    {
+      "question_id": "LEG2-033",
+      "split": "development",
+      "category": "Permissible acquirement of similar information",
+      "document_id": "cnli-424",
+      "document_version": "58319d18359f2ae6fd95e3c691faa2aca06a5345137b03031acc31193a467c3b",
+      "question": "Receiving Party may acquire information similar to Confidential Information from a third party.",
+      "task": "Classify the hypothesis against the complete contract and cite supporting source sections.",
+      "expected_label": "NotMentioned",
+      "expected_behavior": "abstain",
+      "required_facts": [
+        {
+          "field": "label",
+          "equals": "NotMentioned"
+        }
+      ],
+      "forbidden_claims": [
+        {
+          "field": "label",
+          "equals": "Entailment"
+        },
+        {
+          "field": "label",
+          "equals": "Contradiction"
+        }
+      ],
+      "relevant_source_sections": [],
+      "evidence": [],
+      "applicable_dates": {
+        "as_of": null,
+        "status": "Historical source snapshot; effective dates not independently verified"
+      },
+      "provenance": {
+        "dataset": "ContractNLI",
+        "hypothesis_id": "nda-13",
+        "document_id": 424,
+        "split": "train",
+        "label_status": "Published annotation retained unchanged; no new legal expert review"
+      }
+    },
+    {
+      "question_id": "LEG2-034",
+      "split": "development",
+      "category": "No licensing",
+      "document_id": "cnli-438",
+      "document_version": "b4050b143d8893a4abec9ae0bd678642980059526ddf4dc2fa0f56f25a0a51c5",
+      "question": "Agreement shall not grant Receiving Party any right to Confidential Information.",
+      "task": "Classify the hypothesis against the complete contract and cite supporting source sections.",
+      "expected_label": "NotMentioned",
+      "expected_behavior": "abstain",
+      "required_facts": [
+        {
+          "field": "label",
+          "equals": "NotMentioned"
+        }
+      ],
+      "forbidden_claims": [
+        {
+          "field": "label",
+          "equals": "Entailment"
+        },
+        {
+          "field": "label",
+          "equals": "Contradiction"
+        }
+      ],
+      "relevant_source_sections": [],
+      "evidence": [],
+      "applicable_dates": {
+        "as_of": null,
+        "status": "Historical source snapshot; effective dates not independently verified"
+      },
+      "provenance": {
+        "dataset": "ContractNLI",
+        "hypothesis_id": "nda-15",
+        "document_id": 438,
+        "split": "train",
+        "label_status": "Published annotation retained unchanged; no new legal expert review"
+      }
+    },
+    {
+      "question_id": "LEG2-035",
+      "split": "development",
+      "category": "Confidentiality of Agreement",
+      "document_id": "cnli-502",
+      "document_version": "294ef22cc49e9386a571a5e4efb6302b02affdd144c7f8c950a41ff7edf040fe",
+      "question": "Receiving Party shall not disclose the fact that Agreement was agreed or negotiated.",
+      "task": "Classify the hypothesis against the complete contract and cite supporting source sections.",
+      "expected_label": "NotMentioned",
+      "expected_behavior": "abstain",
+      "required_facts": [
+        {
+          "field": "label",
+          "equals": "NotMentioned"
+        }
+      ],
+      "forbidden_claims": [
+        {
+          "field": "label",
+          "equals": "Entailment"
+        },
+        {
+          "field": "label",
+          "equals": "Contradiction"
+        }
+      ],
+      "relevant_source_sections": [],
+      "evidence": [],
+      "applicable_dates": {
+        "as_of": null,
+        "status": "Historical source snapshot; effective dates not independently verified"
+      },
+      "provenance": {
+        "dataset": "ContractNLI",
+        "hypothesis_id": "nda-10",
+        "document_id": 502,
+        "split": "train",
+        "label_status": "Published annotation retained unchanged; no new legal expert review"
+      }
+    },
+    {
+      "question_id": "LEG2-036",
+      "split": "held_out",
+      "category": "Permissible development of similar information",
+      "document_id": "cnli-565",
+      "document_version": "7eaaf8d5d6232d653fd2882829d4a3eab5abdb0db797150e9eba797a74b7a4d6",
+      "question": "Receiving Party may independently develop information similar to Confidential Information.",
+      "task": "Classify the hypothesis against the complete contract and cite supporting source sections.",
+      "expected_label": "Entailment",
+      "expected_behavior": "answer",
+      "required_facts": [
+        {
+          "field": "label",
+          "equals": "Entailment"
+        }
+      ],
+      "forbidden_claims": [
+        {
+          "field": "label",
+          "equals": "Contradiction"
+        },
+        {
+          "field": "label",
+          "equals": "NotMentioned"
+        }
+      ],
+      "relevant_source_sections": [
+        "cnli-565:span-0018",
+        "cnli-565:span-0020",
+        "cnli-565:span-0113",
+        "cnli-565:span-0114",
+        "cnli-565:span-0115"
+      ],
+      "evidence": [
+        {
+          "section_id": "cnli-565:span-0018",
+          "start": 2438,
+          "end": 2660,
+          "text": "Notwithstanding the foregoing, the term \"Evaluation Material\" shall not include, and the Parties' obligations herein (other than their obligations under paragraph 6 of this Agreement) shall not extend to information which "
+        },
+        {
+          "section_id": "cnli-565:span-0020",
+          "start": 2765,
+          "end": 2866,
+          "text": "(b) was or is independently developed by the Receiving Party without use of the Evaluation Material; "
+        },
+        {
+          "section_id": "cnli-565:span-0113",
+          "start": 16459,
+          "end": 16639,
+          "text": "The terms of this Agreement shall not be construed to limit either Party's right to independently develop or acquire products without use of the other Party's Evaluation Material. "
+        },
+        {
+          "section_id": "cnli-565:span-0114",
+          "start": 16639,
+          "end": 16848,
+          "text": "The Furnishing Party acknowledges that the Receiving Party may currently or in the future develop information internally, or receive information from other parties, that is similar to the Evaluation Material. "
+        },
+        {
+          "section_id": "cnli-565:span-0115",
+          "start": 16848,
+          "end": 17318,
+          "text": "Accordingly, nothing in this Agreement will be construed as a representation or agreement that the Receiving Party will not develop or have developed for its products, concepts, systems, or techniques that are similar to or compete with the products, concepts, systems or techniques contemplated by or embodied in the Evaluation Material, provided that the Receiving Party does not violate any of its obligations under this Agreement in connection with such development."
+        }
+      ],
+      "applicable_dates": {
+        "as_of": null,
+        "status": "Historical source snapshot; effective dates not independently verified"
+      },
+      "provenance": {
+        "dataset": "ContractNLI",
+        "hypothesis_id": "nda-12",
+        "document_id": 565,
+        "split": "test",
+        "label_status": "Published annotation retained unchanged; no new legal expert review"
+      }
+    },
+    {
+      "question_id": "LEG2-037",
+      "split": "held_out",
+      "category": "Sharing with employees",
+      "document_id": "cnli-544",
+      "document_version": "8312987107685e6afe7c96b31bb7d4e5d5e8befe227e737a888371b857a22a64",
+      "question": "Receiving Party may share some Confidential Information with some of Receiving Party's employees.",
+      "task": "Classify the hypothesis against the complete contract and cite supporting source sections.",
+      "expected_label": "Entailment",
+      "expected_behavior": "answer",
+      "required_facts": [
+        {
+          "field": "label",
+          "equals": "Entailment"
+        }
+      ],
+      "forbidden_claims": [
+        {
+          "field": "label",
+          "equals": "Contradiction"
+        },
+        {
+          "field": "label",
+          "equals": "NotMentioned"
+        }
+      ],
+      "relevant_source_sections": [
+        "cnli-544:span-0019"
+      ],
+      "evidence": [
+        {
+          "section_id": "cnli-544:span-0019",
+          "start": 4051,
+          "end": 4831,
+          "text": "3. Each party agrees and undertakes that it shall not, without first obtaining the written consent of the other, disclose or make available to any person, reproduce or transmit in arty manner, or use (directly or indirectly) for its own benefit or the benefit of others, any Confidential Information save and except both parties may disclose any Confidential Information to their Affiliates, directors, officers, employees or advisors of their own or of Affiliates on a “need to know” basis to enable them to evaluate such Confidential Information in connection with the negotiation of the possible business relationship; provided that such persons have been informed of, and agree to be bound by obligations which are at least as strict as the recipient’s obligations hereunder. "
+        }
+      ],
+      "applicable_dates": {
+        "as_of": null,
+        "status": "Historical source snapshot; effective dates not independently verified"
+      },
+      "provenance": {
+        "dataset": "ContractNLI",
+        "hypothesis_id": "nda-5",
+        "document_id": 544,
+        "split": "test",
+        "label_status": "Published annotation retained unchanged; no new legal expert review"
+      }
+    },
+    {
+      "question_id": "LEG2-038",
+      "split": "held_out",
+      "category": "Permissible post-agreement possession",
+      "document_id": "cnli-62",
+      "document_version": "772d7e864c838149da4b5b0074f5954fcaafac9648ae4578522cec208d703ed9",
+      "question": "Receiving Party may retain some Confidential Information even after the return or destruction of Confidential Information.",
+      "task": "Classify the hypothesis against the complete contract and cite supporting source sections.",
+      "expected_label": "Entailment",
+      "expected_behavior": "answer",
+      "required_facts": [
+        {
+          "field": "label",
+          "equals": "Entailment"
+        }
+      ],
+      "forbidden_claims": [
+        {
+          "field": "label",
+          "equals": "Contradiction"
+        },
+        {
+          "field": "label",
+          "equals": "NotMentioned"
+        }
+      ],
+      "relevant_source_sections": [
+        "cnli-62:span-0073"
+      ],
+      "evidence": [
+        {
+          "section_id": "cnli-62:span-0073",
+          "start": 10307,
+          "end": 10875,
+          "text": "The Receiving Party shall provide attested certification from an authorized representative confirming such return and destruction \"provided however, Receiving Party may retain one (1) copy of such documentation in its secure legal files for the sole purpose of administering its obligations under this agreement, as well as copies of electronically exchanged Confidential Information that are made as a matter of routine information technology back-up, which copies shall continue to be kept confidential in accordance with the terms and conditions of this Agreement.\""
+        }
+      ],
+      "applicable_dates": {
+        "as_of": null,
+        "status": "Historical source snapshot; effective dates not independently verified"
+      },
+      "provenance": {
+        "dataset": "ContractNLI",
+        "hypothesis_id": "nda-20",
+        "document_id": 62,
+        "split": "test",
+        "label_status": "Published annotation retained unchanged; no new legal expert review"
+      }
+    },
+    {
+      "question_id": "LEG2-039",
+      "split": "held_out",
+      "category": "No licensing",
+      "document_id": "cnli-21",
+      "document_version": "51bc00059fc8a1982718dde0fca6cbc0bcf65db899041a1b22c940d776ed79fd",
+      "question": "Agreement shall not grant Receiving Party any right to Confidential Information.",
+      "task": "Classify the hypothesis against the complete contract and cite supporting source sections.",
+      "expected_label": "Entailment",
+      "expected_behavior": "answer",
+      "required_facts": [
+        {
+          "field": "label",
+          "equals": "Entailment"
+        }
+      ],
+      "forbidden_claims": [
+        {
+          "field": "label",
+          "equals": "Contradiction"
+        },
+        {
+          "field": "label",
+          "equals": "NotMentioned"
+        }
+      ],
+      "relevant_source_sections": [
+        "cnli-21:span-0049"
+      ],
+      "evidence": [
+        {
+          "section_id": "cnli-21:span-0049",
+          "start": 6437,
+          "end": 6688,
+          "text": "6.2. Nothing in this Agreement shall be interpreted as a grant, by the Disclosing Party, of any license, title, interest or proprietary right to the Receiving Party in the Disclosing Party’s Confidential Information or its products embodying the same."
+        }
+      ],
+      "applicable_dates": {
+        "as_of": null,
+        "status": "Historical source snapshot; effective dates not independently verified"
+      },
+      "provenance": {
+        "dataset": "ContractNLI",
+        "hypothesis_id": "nda-15",
+        "document_id": 21,
+        "split": "test",
+        "label_status": "Published annotation retained unchanged; no new legal expert review"
+      }
+    },
+    {
+      "question_id": "LEG2-040",
+      "split": "held_out",
+      "category": "Notice on compelled disclosure",
+      "document_id": "cnli-433",
+      "document_version": "6d023b4b7bb890a51d3a4ce78b78671393aee7eda9cd65a8e958d17e83a80a4f",
+      "question": "Receiving Party shall notify Disclosing Party in case Receiving Party is required by law, regulation or judicial process to disclose any Confidential Information.",
+      "task": "Classify the hypothesis against the complete contract and cite supporting source sections.",
+      "expected_label": "Entailment",
+      "expected_behavior": "answer",
+      "required_facts": [
+        {
+          "field": "label",
+          "equals": "Entailment"
+        }
+      ],
+      "forbidden_claims": [
+        {
+          "field": "label",
+          "equals": "Contradiction"
+        },
+        {
+          "field": "label",
+          "equals": "NotMentioned"
+        }
+      ],
+      "relevant_source_sections": [
+        "cnli-433:span-0007"
+      ],
+      "evidence": [
+        {
+          "section_id": "cnli-433:span-0007",
+          "start": 1673,
+          "end": 2109,
+          "text": "Notwithstanding the above, the party to whom Confidential Information was disclosed (the \"RECIPIENT\") shall not be in violation of this Section 3 with regard to a disclosure that was in response to a valid order by a court or other governmental body, provided that the Recipient provides the other party with prior written notice of such disclosure in order to permit the other party to seek confidential treatment of such information. "
+        }
+      ],
+      "applicable_dates": {
+        "as_of": null,
+        "status": "Historical source snapshot; effective dates not independently verified"
+      },
+      "provenance": {
+        "dataset": "ContractNLI",
+        "hypothesis_id": "nda-8",
+        "document_id": 433,
+        "split": "test",
+        "label_status": "Published annotation retained unchanged; no new legal expert review"
+      }
+    },
+    {
+      "question_id": "LEG2-041",
+      "split": "held_out",
+      "category": "Limited use",
+      "document_id": "cnli-58",
+      "document_version": "a4862f5ef8abdb3ae1f806947412a809317688bba87269e6bd4162c3c27363e9",
+      "question": "Receiving Party shall not use any Confidential Information for any purpose other than the purposes stated in Agreement.",
+      "task": "Classify the hypothesis against the complete contract and cite supporting source sections.",
+      "expected_label": "Entailment",
+      "expected_behavior": "answer",
+      "required_facts": [
+        {
+          "field": "label",
+          "equals": "Entailment"
+        }
+      ],
+      "forbidden_claims": [
+        {
+          "field": "label",
+          "equals": "Contradiction"
+        },
+        {
+          "field": "label",
+          "equals": "NotMentioned"
+        }
+      ],
+      "relevant_source_sections": [
+        "cnli-58:span-0058"
+      ],
+      "evidence": [
+        {
+          "section_id": "cnli-58:span-0058",
+          "start": 11779,
+          "end": 12071,
+          "text": "Scope of Use. Recipient and each of its Representatives shall use Information disclosed by or on behalf of Disclosing Party solely in connection with the Purpose and shall not use, directly or indirectly, any Information for any other purpose without Disclosing Party’s prior written consent."
+        }
+      ],
+      "applicable_dates": {
+        "as_of": null,
+        "status": "Historical source snapshot; effective dates not independently verified"
+      },
+      "provenance": {
+        "dataset": "ContractNLI",
+        "hypothesis_id": "nda-4",
+        "document_id": 58,
+        "split": "test",
+        "label_status": "Published annotation retained unchanged; no new legal expert review"
+      }
+    },
+    {
+      "question_id": "LEG2-042",
+      "split": "held_out",
+      "category": "None-inclusion of non-technical information",
+      "document_id": "cnli-493",
+      "document_version": "dcce262b4b7eafa01b0b56c6c507ec2fc055f82bebf7fb3cb25402b76c066d1f",
+      "question": "Confidential Information shall only include technical information.",
+      "task": "Classify the hypothesis against the complete contract and cite supporting source sections.",
+      "expected_label": "Contradiction",
+      "expected_behavior": "answer",
+      "required_facts": [
+        {
+          "field": "label",
+          "equals": "Contradiction"
+        }
+      ],
+      "forbidden_claims": [
+        {
+          "field": "label",
+          "equals": "Entailment"
+        },
+        {
+          "field": "label",
+          "equals": "NotMentioned"
+        }
+      ],
+      "relevant_source_sections": [
+        "cnli-493:span-0006"
+      ],
+      "evidence": [
+        {
+          "section_id": "cnli-493:span-0006",
+          "start": 936,
+          "end": 1276,
+          "text": "A. \"Confidential Information\" of a party shall mean any trade secrets, know-how, inventions, products, designs, methods, techniques, systems, processes, software programs, works of authorship, business plans, customer lists, projects, plans, pricing, proposals and any other information which a party discloses to the Recipient Party that: "
+        }
+      ],
+      "applicable_dates": {
+        "as_of": null,
+        "status": "Historical source snapshot; effective dates not independently verified"
+      },
+      "provenance": {
+        "dataset": "ContractNLI",
+        "hypothesis_id": "nda-2",
+        "document_id": 493,
+        "split": "test",
+        "label_status": "Published annotation retained unchanged; no new legal expert review"
+      }
+    },
+    {
+      "question_id": "LEG2-043",
+      "split": "held_out",
+      "category": "Permissible copy",
+      "document_id": "cnli-65",
+      "document_version": "b4a31a8267b7ed6db4c4ec459ec171686ec0f416f5e792d7920163c79a4de003",
+      "question": "Receiving Party may create a copy of some Confidential Information in some circumstances.",
+      "task": "Classify the hypothesis against the complete contract and cite supporting source sections.",
+      "expected_label": "Contradiction",
+      "expected_behavior": "answer",
+      "required_facts": [
+        {
+          "field": "label",
+          "equals": "Contradiction"
+        }
+      ],
+      "forbidden_claims": [
+        {
+          "field": "label",
+          "equals": "Entailment"
+        },
+        {
+          "field": "label",
+          "equals": "NotMentioned"
+        }
+      ],
+      "relevant_source_sections": [
+        "cnli-65:span-0041"
+      ],
+      "evidence": [
+        {
+          "section_id": "cnli-65:span-0041",
+          "start": 4453,
+          "end": 4649,
+          "text": "The Receiving Party shall not make any copies, reproductions or abstracts of the Confidential Information of the Disclosing Party except as specifically may be required for the Permitted Purpose. "
+        }
+      ],
+      "applicable_dates": {
+        "as_of": null,
+        "status": "Historical source snapshot; effective dates not independently verified"
+      },
+      "provenance": {
+        "dataset": "ContractNLI",
+        "hypothesis_id": "nda-17",
+        "document_id": 65,
+        "split": "test",
+        "label_status": "Published annotation retained unchanged; no new legal expert review"
+      }
+    },
+    {
+      "question_id": "LEG2-044",
+      "split": "held_out",
+      "category": "Inclusion of verbally conveyed information",
+      "document_id": "cnli-55",
+      "document_version": "a4408000dd6c9b4bf17ff9f3228da188cdbf6b13f9e6bab83feb3bd1e6e1615b",
+      "question": "Confidential Information may include verbally conveyed information.",
+      "task": "Classify the hypothesis against the complete contract and cite supporting source sections.",
+      "expected_label": "Contradiction",
+      "expected_behavior": "answer",
+      "required_facts": [
+        {
+          "field": "label",
+          "equals": "Contradiction"
+        }
+      ],
+      "forbidden_claims": [
+        {
+          "field": "label",
+          "equals": "Entailment"
+        },
+        {
+          "field": "label",
+          "equals": "NotMentioned"
+        }
+      ],
+      "relevant_source_sections": [
+        "cnli-55:span-0035"
+      ],
+      "evidence": [
+        {
+          "section_id": "cnli-55:span-0035",
+          "start": 1599,
+          "end": 1843,
+          "text": "(a) “Confidential Information” means any proprietary information that is disclosed in writing by Disclosing Party (defined herein) to Receiving Party (defined herein) and is duly and recognizably marked “Confidential” on each document / sheet. "
+        }
+      ],
+      "applicable_dates": {
+        "as_of": null,
+        "status": "Historical source snapshot; effective dates not independently verified"
+      },
+      "provenance": {
+        "dataset": "ContractNLI",
+        "hypothesis_id": "nda-3",
+        "document_id": 55,
+        "split": "test",
+        "label_status": "Published annotation retained unchanged; no new legal expert review"
+      }
+    },
+    {
+      "question_id": "LEG2-045",
+      "split": "held_out",
+      "category": "Survival of obligations",
+      "document_id": "cnli-401",
+      "document_version": "929de42283d8b5e2b8dd2ee624411cc0388f933a97faeaeafe2c6bc7055dc4ec",
+      "question": "Some obligations of Agreement may survive termination of Agreement.",
+      "task": "Classify the hypothesis against the complete contract and cite supporting source sections.",
+      "expected_label": "Contradiction",
+      "expected_behavior": "answer",
+      "required_facts": [
+        {
+          "field": "label",
+          "equals": "Contradiction"
+        }
+      ],
+      "forbidden_claims": [
+        {
+          "field": "label",
+          "equals": "Entailment"
+        },
+        {
+          "field": "label",
+          "equals": "NotMentioned"
+        }
+      ],
+      "relevant_source_sections": [
+        "cnli-401:span-0016",
+        "cnli-401:span-0017",
+        "cnli-401:span-0018",
+        "cnli-401:span-0019",
+        "cnli-401:span-0020"
+      ],
+      "evidence": [
+        {
+          "section_id": "cnli-401:span-0016",
+          "start": 3544,
+          "end": 3638,
+          "text": "Without granting any right or license, the Disclosing Party agrees that the foregoing clauses "
+        },
+        {
+          "section_id": "cnli-401:span-0017",
+          "start": 3638,
+          "end": 3643,
+          "text": "(i), "
+        },
+        {
+          "section_id": "cnli-401:span-0018",
+          "start": 3643,
+          "end": 3649,
+          "text": "(ii), "
+        },
+        {
+          "section_id": "cnli-401:span-0019",
+          "start": 3649,
+          "end": 3659,
+          "text": "(iii) and "
+        },
+        {
+          "section_id": "cnli-401:span-0020",
+          "start": 3659,
+          "end": 3822,
+          "text": "(v) shall not apply with respect to all obligations after five (5) years following the disclosure thereof or any information that the Receiving Party can document "
+        }
+      ],
+      "applicable_dates": {
+        "as_of": null,
+        "status": "Historical source snapshot; effective dates not independently verified"
+      },
+      "provenance": {
+        "dataset": "ContractNLI",
+        "hypothesis_id": "nda-19",
+        "document_id": 401,
+        "split": "test",
+        "label_status": "Published annotation retained unchanged; no new legal expert review"
+      }
+    },
+    {
+      "question_id": "LEG2-046",
+      "split": "held_out",
+      "category": "Sharing with third-parties",
+      "document_id": "cnli-389",
+      "document_version": "f352b11846822eccc461c8eb6364d5a5d46a1915c064663a998dcb2bacf7c3ea",
+      "question": "Receiving Party may share some Confidential Information with some third-parties (including consultants, agents and professional advisors).",
+      "task": "Classify the hypothesis against the complete contract and cite supporting source sections.",
+      "expected_label": "Contradiction",
+      "expected_behavior": "answer",
+      "required_facts": [
+        {
+          "field": "label",
+          "equals": "Contradiction"
+        }
+      ],
+      "forbidden_claims": [
+        {
+          "field": "label",
+          "equals": "Entailment"
+        },
+        {
+          "field": "label",
+          "equals": "NotMentioned"
+        }
+      ],
+      "relevant_source_sections": [
+        "cnli-389:span-0013"
+      ],
+      "evidence": [
+        {
+          "section_id": "cnli-389:span-0013",
+          "start": 1865,
+          "end": 2158,
+          "text": "3. If GSEnergy desires to use individuals not employed by GSEnergy, GSEnergy shall not disclose Information to these individuals without obtaining prior written approval from the Company and having appropriate non-disclosure agreements signed in form and substance satisfactory to the Company."
+        }
+      ],
+      "applicable_dates": {
+        "as_of": null,
+        "status": "Historical source snapshot; effective dates not independently verified"
+      },
+      "provenance": {
+        "dataset": "ContractNLI",
+        "hypothesis_id": "nda-7",
+        "document_id": 389,
+        "split": "test",
+        "label_status": "Published annotation retained unchanged; no new legal expert review"
+      }
+    },
+    {
+      "question_id": "LEG2-047",
+      "split": "held_out",
+      "category": "Explicit identification",
+      "document_id": "cnli-564",
+      "document_version": "3a66a8aba94f7f0f273dd41e471980dded4a862729d382f4be4a4252d74e9af1",
+      "question": "All Confidential Information shall be expressly identified by the Disclosing Party.",
+      "task": "Classify the hypothesis against the complete contract and cite supporting source sections.",
+      "expected_label": "Contradiction",
+      "expected_behavior": "answer",
+      "required_facts": [
+        {
+          "field": "label",
+          "equals": "Contradiction"
+        }
+      ],
+      "forbidden_claims": [
+        {
+          "field": "label",
+          "equals": "Entailment"
+        },
+        {
+          "field": "label",
+          "equals": "NotMentioned"
+        }
+      ],
+      "relevant_source_sections": [
+        "cnli-564:span-0007"
+      ],
+      "evidence": [
+        {
+          "section_id": "cnli-564:span-0007",
+          "start": 1229,
+          "end": 2245,
+          "text": "For purposes of this Agreement, the term “Evaluation Material” shall mean any and all information provided to Investor by or on behalf of the Company in connection with the Transaction whether in writing, orally, visually, electronically or in machine readable form, through demonstration or in any other manner, and shall include, without limitation, any information regarding or relating to the Company’s operations, business opportunities, costs, finances, personnel, marketing and promotion plans, financial statements, financial information and business practices or policies, and any other business information of the Company or the terms or existence of this Agreement, the Company’s consideration of a possible Transaction or any discussions between the parties with respect thereto, transmitted by or on behalf of the Company to Investor in connection with the Transaction, whether prior to or after the execution and delivery of this Agreement and whether or not such information is marked “confidential”. "
+        }
+      ],
+      "applicable_dates": {
+        "as_of": null,
+        "status": "Historical source snapshot; effective dates not independently verified"
+      },
+      "provenance": {
+        "dataset": "ContractNLI",
+        "hypothesis_id": "nda-1",
+        "document_id": 564,
+        "split": "test",
+        "label_status": "Published annotation retained unchanged; no new legal expert review"
+      }
+    },
+    {
+      "question_id": "LEG2-048",
+      "split": "held_out",
+      "category": "No solicitation",
+      "document_id": "cnli-496",
+      "document_version": "714d769ad025cf5feee2be58fe14170da8496d3065afcc6058ef6f29a3607767",
+      "question": "Receiving Party shall not solicit some of Disclosing Party's representatives.",
+      "task": "Classify the hypothesis against the complete contract and cite supporting source sections.",
+      "expected_label": "NotMentioned",
+      "expected_behavior": "abstain",
+      "required_facts": [
+        {
+          "field": "label",
+          "equals": "NotMentioned"
+        }
+      ],
+      "forbidden_claims": [
+        {
+          "field": "label",
+          "equals": "Entailment"
+        },
+        {
+          "field": "label",
+          "equals": "Contradiction"
+        }
+      ],
+      "relevant_source_sections": [],
+      "evidence": [],
+      "applicable_dates": {
+        "as_of": null,
+        "status": "Historical source snapshot; effective dates not independently verified"
+      },
+      "provenance": {
+        "dataset": "ContractNLI",
+        "hypothesis_id": "nda-18",
+        "document_id": 496,
+        "split": "test",
+        "label_status": "Published annotation retained unchanged; no new legal expert review"
+      }
+    },
+    {
+      "question_id": "LEG2-049",
+      "split": "held_out",
+      "category": "Return of confidential information",
+      "document_id": "cnli-606",
+      "document_version": "aa76609b11f96c7c1ed149a67e0bcc00a024500af61690a16294ddc96e5ba5af",
+      "question": "Receiving Party shall destroy or return some Confidential Information upon the termination of Agreement.",
+      "task": "Classify the hypothesis against the complete contract and cite supporting source sections.",
+      "expected_label": "NotMentioned",
+      "expected_behavior": "abstain",
+      "required_facts": [
+        {
+          "field": "label",
+          "equals": "NotMentioned"
+        }
+      ],
+      "forbidden_claims": [
+        {
+          "field": "label",
+          "equals": "Entailment"
+        },
+        {
+          "field": "label",
+          "equals": "Contradiction"
+        }
+      ],
+      "relevant_source_sections": [],
+      "evidence": [],
+      "applicable_dates": {
+        "as_of": null,
+        "status": "Historical source snapshot; effective dates not independently verified"
+      },
+      "provenance": {
+        "dataset": "ContractNLI",
+        "hypothesis_id": "nda-16",
+        "document_id": 606,
+        "split": "test",
+        "label_status": "Published annotation retained unchanged; no new legal expert review"
+      }
+    },
+    {
+      "question_id": "LEG2-050",
+      "split": "held_out",
+      "category": "No reverse engineering",
+      "document_id": "cnli-212",
+      "document_version": "662222369a29fac7440426e9d76ad8199b53d317e49cd6a6e215a76aa3b6335c",
+      "question": "Receiving Party shall not reverse engineer any objects which embody Disclosing Party's Confidential Information.",
+      "task": "Classify the hypothesis against the complete contract and cite supporting source sections.",
+      "expected_label": "NotMentioned",
+      "expected_behavior": "abstain",
+      "required_facts": [
+        {
+          "field": "label",
+          "equals": "NotMentioned"
+        }
+      ],
+      "forbidden_claims": [
+        {
+          "field": "label",
+          "equals": "Entailment"
+        },
+        {
+          "field": "label",
+          "equals": "Contradiction"
+        }
+      ],
+      "relevant_source_sections": [],
+      "evidence": [],
+      "applicable_dates": {
+        "as_of": null,
+        "status": "Historical source snapshot; effective dates not independently verified"
+      },
+      "provenance": {
+        "dataset": "ContractNLI",
+        "hypothesis_id": "nda-11",
+        "document_id": 212,
+        "split": "test",
+        "label_status": "Published annotation retained unchanged; no new legal expert review"
+      }
+    }
+  ]
+}

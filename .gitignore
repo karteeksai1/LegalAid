@@ -59,3 +59,7 @@ tmp/
 *.pem
 *.key
 *.crt
+
+# Evaluation local artifacts
+work/
+!.env.eval.example
