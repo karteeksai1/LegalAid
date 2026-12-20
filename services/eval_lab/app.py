@@ -55,7 +55,7 @@ async def index():
     async with r.lock:
         if r.tasks:raise HTTPException(409,'Wait for the active job to finish')
         if missing:=r.ready():raise HTTPException(400,'Configure '+', '.join(missing)+' and restart the lab')
-        job={'id':'index-'+r.namespace,'namespace':r.namespace,'status':'running','created_at':now(),'total':len(r.data.sections),'completed':0,'corpus_version':r.data.corpus_version}
+        job={'id':'index-'+r.namespace,'namespace':r.namespace,'status':'running','created_at':now(),'total':sum(bool(s['text'].strip()) for s in r.data.sections.values()),'completed':0,'corpus_version':r.data.corpus_version}
         r.store.save('index',job);r.launch(r.index(job));return job
 
 @app.post('/api/runs',status_code=202)

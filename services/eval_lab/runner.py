@@ -51,7 +51,8 @@ class Runner:
     async def index(self,job):
         usage=Counter()
         try:
-            sections=[(doc['document_id'],s) for doc in self.data.docs.values() for s in doc['sections']]
+            sections=[(doc['document_id'],s) for doc in self.data.docs.values() for s in doc['sections'] if s['text'].strip()]
+            job['total']=len(sections)
             for start in range(0,len(sections),32):
                 batch=sections[start:start+32]
                 vectors,u=await self.provider.embed([s['text'] for _,s in batch],'passage');usage.update(u)
@@ -62,7 +63,7 @@ class Runner:
             for attempt in range(12):
                 good=True
                 for doc in self.data.docs.values():
-                    ids=[s['section_id'] for s in doc['sections']]
+                    ids=[s['section_id'] for s in doc['sections'] if s['text'].strip()]
                     # Fetch uses GET. Only safe IDs and namespace from our fixed corpus.
                     r=await self.provider.client.get(self.provider.settings.host+'/vectors/fetch',params=[('namespace',self.namespace)]+[('ids',i) for i in ids],headers={'Api-Key':self.provider.settings.pinecone_key,'X-Pinecone-Api-Version':'2025-10'})
                     if r.status_code!=200:raise ProviderError(f'index readiness HTTP {r.status_code}')
